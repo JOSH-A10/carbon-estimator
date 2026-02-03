@@ -1,0 +1,80 @@
+{
+  "status": "awaiting_lidar_tiles",
+  "start_time": "2026-02-03T01:13:27.749223",
+  "aoi_path": "data\\raw\\aoi_california_nocal_wildfires_b4_2018.geojson",
+  "year": 2018,
+  "output_directory": "outputs",
+  "aoi_metadata": {
+    "bounds": {
+      "west": -121.7,
+      "south": 39.75,
+      "east": -121.5,
+      "north": 39.95
+    },
+    "area_ha": 4.000000000000114e-06,
+    "area_km2": 4.000000000000114e-08,
+    "geometry_count": 1,
+    "crs": "EPSG:4326",
+    "source_file": "data\\raw\\aoi_california_nocal_wildfires_b4_2018.geojson"
+  },
+  "sentinel2_metadata": {
+    "status": "success",
+    "usage_scope": "QA_VISUALIZATION_ONLY",
+    "warning": "NOT for biomass estimation - use GEDI L4A",
+    "outputs": {
+      "ndvi": "outputs\\sentinel2\\ndvi.tif",
+      "evi": "outputs\\sentinel2\\evi.tif",
+      "ndmi": "outputs\\sentinel2\\ndmi.tif"
+    },
+    "year": 2018,
+    "image_count": 34
+  },
+  "sentinel1_metadata": {
+    "status": "success",
+    "usage_scope": "DISTURBANCE_DETECTION_ONLY",
+    "warning": "NOT for biomass/height - use GEDI L4A",
+    "outputs": {
+      "vv": "outputs\\sentinel1\\vv.tif",
+      "vh": "outputs\\sentinel1\\vh.tif"
+    },
+    "year": 2018,
+    "image_count": 106
+  },
+  "forest_mask_path": "outputs\\masks\\forest_mask.tif",
+  "forest_area_ha": 19422.45529411767,
+  "gedi_result": {
+    "status": "no_data",
+    "footprint_count": 0,
+    "mean_agb_Mg_ha": 0.0,
+    "std_agb_Mg_ha": 0.0,
+    "reason": "No GEDI L4A footprints intersect AOI for selected year",
+    "suggestion": "Increase AOI size or select a different year (GEDI operational: 2019-04 to present)",
+    "gedi_available": false
+  },
+  "end_time": "2026-02-03T01:14:24.306110",
+  "duration_seconds": 56.556887,
+  "message": "USGS 3DEP project exists but LAS/LAZ tiles are not exposed via TNM Products API",
+  "suggestion": "Download tiles from nationalmap.gov and place in outputs\\lidar\\tiles\\cache\\224823",
+  "final_result": "LiDAR project detected - awaiting tile provision",
+  "biomass_source": "pending",
+  "als_attempted": true,
+  "als_result": {
+    "status": "awaiting_lidar_tiles",
+    "footprint_count": 0,
+    "mean_agb_Mg_ha": 0.0,
+    "std_agb_Mg_ha": 0.0,
+    "reason": "USGS 3DEP project exists but LAS/LAZ tiles are not exposed via TNM Products API",
+    "project": "CA_SierraNevada_B22",
+    "project_id": "224823",
+    "acquisition_year": "2021",
+    "required_action": "Provide LAS/LAZ tiles manually or via mirror",
+    "tile_location": "outputs\\lidar\\tiles\\cache\\224823",
+    "suggestion": "Download tiles from nationalmap.gov and place in outputs\\lidar\\tiles\\cache\\224823",
+    "access_mode": "local_tiles",
+    "als_available": true,
+    "download_status": "no_files",
+    "analysis_year": 2018,
+    "temporal_note": "ALS year not forced; latest available structural data used",
+    "note": "ALS is available but tiles must be provided manually (not NO_DATA)"
+  }
+}

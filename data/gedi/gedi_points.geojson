@@ -1,0 +1,6632 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81055526361594,
+          9.48881247573171
+        ]
+      },
+      "properties": {
+        "rh98": 39.490002,
+        "rh95": 38.259998,
+        "quality_flag": 1,
+        "sensitivity": 0.990094006061554,
+        "longitude": 76.81055526361594,
+        "latitude": 9.48881247573171
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81100819061989,
+          9.488358104978252
+        ]
+      },
+      "properties": {
+        "rh98": 17.459999,
+        "rh95": 16.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.9908720254898071,
+        "longitude": 76.81100819061989,
+        "latitude": 9.488358104978252
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80553630723875,
+          9.486804277587265
+        ]
+      },
+      "properties": {
+        "rh98": 19.219999,
+        "rh95": 18.129999,
+        "quality_flag": 1,
+        "sensitivity": 0.9876160025596619,
+        "longitude": 76.80553630723875,
+        "latitude": 9.486804277587265
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82215344406627,
+          9.486492156332751
+        ]
+      },
+      "properties": {
+        "rh98": 8.260000228881836,
+        "rh95": 6.570000171661377,
+        "quality_flag": 1,
+        "sensitivity": 0.987991988658905,
+        "longitude": 76.82215344406627,
+        "latitude": 9.486492156332751
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80576159084565,
+          9.486351086971705
+        ]
+      },
+      "properties": {
+        "rh98": 16.860001,
+        "rh95": 16.040001,
+        "quality_flag": 1,
+        "sensitivity": 0.9835940003395081,
+        "longitude": 76.80576159084565,
+        "latitude": 9.486351086971705
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81236340275096,
+          9.486316968534968
+        ]
+      },
+      "properties": {
+        "rh98": 32.720001,
+        "rh95": 31.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.9914860129356384,
+        "longitude": 76.81236340275096,
+        "latitude": 9.486316968534968
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80598687394524,
+          9.485897896309963
+        ]
+      },
+      "properties": {
+        "rh98": 36.68000030517578,
+        "rh95": 35.450001,
+        "quality_flag": 1,
+        "sensitivity": 0.9930869936943054,
+        "longitude": 76.80598687394524,
+        "latitude": 9.485897896309963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8064398049825,
+          9.485443530992454
+        ]
+      },
+      "properties": {
+        "rh98": 18.399999618530273,
+        "rh95": 17.540001,
+        "quality_flag": 1,
+        "sensitivity": 0.9911559820175171,
+        "longitude": 76.8064398049825,
+        "latitude": 9.485443530992454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81304159704415,
+          9.485409403002832
+        ]
+      },
+      "properties": {
+        "rh98": 25.90999984741211,
+        "rh95": 25.09000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9930199980735779,
+        "longitude": 76.81304159704415,
+        "latitude": 9.485409403002832
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81326686930883,
+          9.484956209526008
+        ]
+      },
+      "properties": {
+        "rh98": 22.549999,
+        "rh95": 21.579999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9928939938545227,
+        "longitude": 76.81326686930883,
+        "latitude": 9.484956209526008
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81371978797067,
+          9.484501836777392
+        ]
+      },
+      "properties": {
+        "rh98": 26.399999618530273,
+        "rh95": 25.389999,
+        "quality_flag": 1,
+        "sensitivity": 0.9929119944572449,
+        "longitude": 76.81371978797067,
+        "latitude": 9.484501836777392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81394505889438,
+          9.4840486431186
+        ]
+      },
+      "properties": {
+        "rh98": 21.610001,
+        "rh95": 20.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9920200109481812,
+        "longitude": 76.81394505889438,
+        "latitude": 9.4840486431186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8075697598101,
+          9.48385560016514
+        ]
+      },
+      "properties": {
+        "rh98": 26.31999969482422,
+        "rh95": 25.43000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9938830137252808,
+        "longitude": 76.8075697598101,
+        "latitude": 9.48385560016514
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81417032931135,
+          9.48359544941418
+        ]
+      },
+      "properties": {
+        "rh98": 29.129999,
+        "rh95": 28.049999,
+        "quality_flag": 1,
+        "sensitivity": 0.9937959909439087,
+        "longitude": 76.81417032931135,
+        "latitude": 9.48359544941418
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8080226862006,
+          9.48340123363486
+        ]
+      },
+      "properties": {
+        "rh98": 18.469999,
+        "rh95": 17.389999,
+        "quality_flag": 1,
+        "sensitivity": 0.9901610016822815,
+        "longitude": 76.8080226862006,
+        "latitude": 9.48340123363486
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81462443340264,
+          9.483367083088782
+        ]
+      },
+      "properties": {
+        "rh98": 38.18000030517578,
+        "rh95": 35.259998,
+        "quality_flag": 1,
+        "sensitivity": 0.9906240105628967,
+        "longitude": 76.81462443340264,
+        "latitude": 9.483367083088782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80824796485845,
+          9.482948042355705
+        ]
+      },
+      "properties": {
+        "rh98": 16.600000381469727,
+        "rh95": 15.8100004196167,
+        "quality_flag": 1,
+        "sensitivity": 0.9897130131721497,
+        "longitude": 76.80824796485845,
+        "latitude": 9.482948042355705
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81484970256858,
+          9.482913889180098
+        ]
+      },
+      "properties": {
+        "rh98": 25.84000015258789,
+        "rh95": 24.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.989018976688385,
+        "longitude": 76.81484970256858,
+        "latitude": 9.482913889180098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82509253389856,
+          9.482634641031927
+        ]
+      },
+      "properties": {
+        "rh98": 29.870001,
+        "rh95": 28.860001,
+        "quality_flag": 1,
+        "sensitivity": 0.9830129742622375,
+        "longitude": 76.82509253389856,
+        "latitude": 9.482634641031927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81530261658472,
+          9.4824595152226
+        ]
+      },
+      "properties": {
+        "rh98": 31.670000076293945,
+        "rh95": 30.440001,
+        "quality_flag": 1,
+        "sensitivity": 0.9937450289726257,
+        "longitude": 76.81530261658472,
+        "latitude": 9.4824595152226
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8253177877344,
+          9.482181443032784
+        ]
+      },
+      "properties": {
+        "rh98": 29.040001,
+        "rh95": 27.879999,
+        "quality_flag": 1,
+        "sensitivity": 0.9867349863052368,
+        "longitude": 76.8253177877344,
+        "latitude": 9.482181443032784
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81552788441014,
+          9.482006321132296
+        ]
+      },
+      "properties": {
+        "rh98": 25.579999923706055,
+        "rh95": 24.75,
+        "quality_flag": 1,
+        "sensitivity": 0.9851610064506531,
+        "longitude": 76.81552788441014,
+        "latitude": 9.482006321132296
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81575315172904,
+          9.481553126996499
+        ]
+      },
+      "properties": {
+        "rh98": 22.620001,
+        "rh95": 20.979999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9894639849662781,
+        "longitude": 76.81575315172904,
+        "latitude": 9.481553126996499
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81620606288666,
+          9.481098752392628
+        ]
+      },
+      "properties": {
+        "rh98": 22.549999,
+        "rh95": 21.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9874879717826843,
+        "longitude": 76.81620606288666,
+        "latitude": 9.481098752392628
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82622238467759,
+          9.481046667507435
+        ]
+      },
+      "properties": {
+        "rh98": 12.289999961853027,
+        "rh95": 11.25,
+        "quality_flag": 1,
+        "sensitivity": 0.9861879944801331,
+        "longitude": 76.82622238467759,
+        "latitude": 9.481046667507435
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8098308251634,
+          9.480905740666893
+        ]
+      },
+      "properties": {
+        "rh98": 22.43000030517578,
+        "rh95": 21.200001,
+        "quality_flag": 1,
+        "sensitivity": 0.9942319989204407,
+        "longitude": 76.8098308251634,
+        "latitude": 9.480905740666893
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82690052967189,
+          9.480139083627398
+        ]
+      },
+      "properties": {
+        "rh98": 20.479999542236328,
+        "rh95": 19.549999,
+        "quality_flag": 1,
+        "sensitivity": 0.9865130186080933,
+        "longitude": 76.82690052967189,
+        "latitude": 9.480139083627398
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81028137476109,
+          9.479999357104216
+        ]
+      },
+      "properties": {
+        "rh98": 18.280001,
+        "rh95": 16.969999,
+        "quality_flag": 1,
+        "sensitivity": 0.9823219776153564,
+        "longitude": 76.81028137476109,
+        "latitude": 9.479999357104216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82712577990645,
+          9.479685885156318
+        ]
+      },
+      "properties": {
+        "rh98": 23.020000457763672,
+        "rh95": 21.719999,
+        "quality_flag": 1,
+        "sensitivity": 0.9883019924163818,
+        "longitude": 76.82712577990645,
+        "latitude": 9.479685885156318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82735102963524,
+          9.479232686640511
+        ]
+      },
+      "properties": {
+        "rh98": 30.200001,
+        "rh95": 29.379999,
+        "quality_flag": 1,
+        "sensitivity": 0.9890140295028687,
+        "longitude": 76.82735102963524,
+        "latitude": 9.479232686640511
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8278039201989,
+          9.478778300409457
+        ]
+      },
+      "properties": {
+        "rh98": 20.219999,
+        "rh95": 19.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9879519939422607,
+        "longitude": 76.8278039201989,
+        "latitude": 9.478778300409457
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82803036503435,
+          9.478551107154214
+        ]
+      },
+      "properties": {
+        "rh98": 22.15999984741211,
+        "rh95": 20.739999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9904879927635193,
+        "longitude": 76.82803036503435,
+        "latitude": 9.478551107154214
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82870850095289,
+          9.47764352146702
+        ]
+      },
+      "properties": {
+        "rh98": 27.850000381469727,
+        "rh95": 26.729999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9895849823951721,
+        "longitude": 76.82870850095289,
+        "latitude": 9.47764352146702
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82938663350971,
+          9.47673593509358
+        ]
+      },
+      "properties": {
+        "rh98": 13.680000305175781,
+        "rh95": 12.520000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9924319982528687,
+        "longitude": 76.82938663350971,
+        "latitude": 9.47673593509358
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82983832090444,
+          9.476055542049927
+        ]
+      },
+      "properties": {
+        "rh98": 28.06999969482422,
+        "rh95": 26.879999,
+        "quality_flag": 1,
+        "sensitivity": 0.9926959872245789,
+        "longitude": 76.82983832090444,
+        "latitude": 9.476055542049927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83029120420859,
+          9.47560115392562
+        ]
+      },
+      "properties": {
+        "rh98": 29.309999,
+        "rh95": 28.40999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9947789907455444,
+        "longitude": 76.83029120420859,
+        "latitude": 9.47560115392562
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83074169078705,
+          9.474694755146729
+        ]
+      },
+      "properties": {
+        "rh98": 23.65999984741211,
+        "rh95": 22.729999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9878039956092834,
+        "longitude": 76.83074169078705,
+        "latitude": 9.474694755146729
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83119457123601,
+          9.474240366381665
+        ]
+      },
+      "properties": {
+        "rh98": 20.40999984741211,
+        "rh95": 19.620001,
+        "quality_flag": 1,
+        "sensitivity": 0.9844729900360107,
+        "longitude": 76.83119457123601,
+        "latitude": 9.474240366381665
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83413226793128,
+          9.470156806526843
+        ]
+      },
+      "properties": {
+        "rh98": 20.030001,
+        "rh95": 19.100000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9903990030288696,
+        "longitude": 76.83413226793128,
+        "latitude": 9.470156806526843
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83458513827136,
+          9.46970241523371
+        ]
+      },
+      "properties": {
+        "rh98": 21.870001,
+        "rh95": 20.969999,
+        "quality_flag": 1,
+        "sensitivity": 0.9865289926528931,
+        "longitude": 76.83458513827136,
+        "latitude": 9.46970241523371
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83481037328403,
+          9.469249214752011
+        ]
+      },
+      "properties": {
+        "rh98": 20.149999618530273,
+        "rh95": 18.540001,
+        "quality_flag": 1,
+        "sensitivity": 0.9849510192871094,
+        "longitude": 76.83481037328403,
+        "latitude": 9.469249214752011
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83571490857682,
+          9.468114426189484
+        ]
+      },
+      "properties": {
+        "rh98": 19.290001,
+        "rh95": 18.459999,
+        "quality_flag": 1,
+        "sensitivity": 0.9906460046768188,
+        "longitude": 76.83571490857682,
+        "latitude": 9.468114426189484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83594014133239,
+          9.467661225419132
+        ]
+      },
+      "properties": {
+        "rh98": 25.979999542236328,
+        "rh95": 24.93000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9900370240211487,
+        "longitude": 76.83594014133239,
+        "latitude": 9.467661225419132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82660358242994,
+          9.467031941517932
+        ]
+      },
+      "properties": {
+        "rh98": 9.380000114440918,
+        "rh95": 6.989999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9808419942855835,
+        "longitude": 76.82660358242994,
+        "latitude": 9.467031941517932
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82682882782504,
+          9.466578744453168
+        ]
+      },
+      "properties": {
+        "rh98": 19.110001,
+        "rh95": 16.600000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9866250157356262,
+        "longitude": 76.82682882782504,
+        "latitude": 9.466578744453168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82045389055877,
+          9.466385876807948
+        ]
+      },
+      "properties": {
+        "rh98": 27.299999,
+        "rh95": 26.59000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9884589910507202,
+        "longitude": 76.82045389055877,
+        "latitude": 9.466385876807948
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8209067782725,
+          9.465931500639751
+        ]
+      },
+      "properties": {
+        "rh98": 17.760000228881836,
+        "rh95": 16.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.9866610169410706,
+        "longitude": 76.8209067782725,
+        "latitude": 9.465931500639751
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.827506949847,
+          9.465671164338616
+        ]
+      },
+      "properties": {
+        "rh98": 23.479999542236328,
+        "rh95": 22.770000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9878680109977722,
+        "longitude": 76.827506949847,
+        "latitude": 9.465671164338616
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8211320313958,
+          9.465478305938552
+        ]
+      },
+      "properties": {
+        "rh98": 35.040001,
+        "rh95": 33.990002,
+        "quality_flag": 1,
+        "sensitivity": 0.9890329837799072,
+        "longitude": 76.8211320313958,
+        "latitude": 9.465478305938552
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82135728401394,
+          9.46502511119249
+        ]
+      },
+      "properties": {
+        "rh98": 29.950001,
+        "rh95": 28.459999,
+        "quality_flag": 1,
+        "sensitivity": 0.996088981628418,
+        "longitude": 76.82135728401394,
+        "latitude": 9.46502511119249
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82818506851183,
+          9.464763583539115
+        ]
+      },
+      "properties": {
+        "rh98": 41.099998,
+        "rh95": 37.880001,
+        "quality_flag": 1,
+        "sensitivity": 0.9887359738349915,
+        "longitude": 76.82818506851183,
+        "latitude": 9.464763583539115
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.821810168875,
+          9.464570734381821
+        ]
+      },
+      "properties": {
+        "rh98": 16.670000076293945,
+        "rh95": 15.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9906200170516968,
+        "longitude": 76.821810168875,
+        "latitude": 9.464570734381821
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82841150562184,
+          9.464536391644083
+        ]
+      },
+      "properties": {
+        "rh98": 25.5,
+        "rh95": 23.219999,
+        "quality_flag": 1,
+        "sensitivity": 0.986981987953186,
+        "longitude": 76.82841150562184,
+        "latitude": 9.464536391644083
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82203542015607,
+          9.464117539456044
+        ]
+      },
+      "properties": {
+        "rh98": 20.190001,
+        "rh95": 18.959999,
+        "quality_flag": 1,
+        "sensitivity": 0.9912459850311279,
+        "longitude": 76.82203542015607,
+        "latitude": 9.464117539456044
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82863674742285,
+          9.464083194110076
+        ]
+      },
+      "properties": {
+        "rh98": 24.979999542236328,
+        "rh95": 24.040001,
+        "quality_flag": 1,
+        "sensitivity": 0.9883990287780762,
+        "longitude": 76.82863674742285,
+        "latitude": 9.464083194110076
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82226186172495,
+          9.463890350843634
+        ]
+      },
+      "properties": {
+        "rh98": 15.069999694824219,
+        "rh95": 14.170000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9885720014572144,
+        "longitude": 76.82226186172495,
+        "latitude": 9.463890350843634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8290896199199,
+          9.463628809907155
+        ]
+      },
+      "properties": {
+        "rh98": 21.579999923706055,
+        "rh95": 20.56999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9874250292778015,
+        "longitude": 76.8290896199199,
+        "latitude": 9.463628809907155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82271474397145,
+          9.463435973339593
+        ]
+      },
+      "properties": {
+        "rh98": 18.809999,
+        "rh95": 17.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9861810207366943,
+        "longitude": 76.82271474397145,
+        "latitude": 9.463435973339593
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82931486038463,
+          9.463175612194622
+        ]
+      },
+      "properties": {
+        "rh98": 22.360001,
+        "rh95": 21.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9892609715461731,
+        "longitude": 76.82931486038463,
+        "latitude": 9.463175612194622
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82293999349979,
+          9.46298277816688
+        ]
+      },
+      "properties": {
+        "rh98": 21.690001,
+        "rh95": 20.489999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9893249869346619,
+        "longitude": 76.82293999349979,
+        "latitude": 9.46298277816688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82954010034474,
+          9.462722414437774
+        ]
+      },
+      "properties": {
+        "rh98": 16.260000228881836,
+        "rh95": 15.369999885559082,
+        "quality_flag": 1,
+        "sensitivity": 0.9889749884605408,
+        "longitude": 76.82954010034474,
+        "latitude": 9.462722414437774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82316524252322,
+          9.462529582949461
+        ]
+      },
+      "properties": {
+        "rh98": 26.770000457763672,
+        "rh95": 25.799999,
+        "quality_flag": 1,
+        "sensitivity": 0.9889730215072632,
+        "longitude": 76.82316524252322,
+        "latitude": 9.462529582949461
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82361812191793,
+          9.462075204803842
+        ]
+      },
+      "properties": {
+        "rh98": 15.4399995803833,
+        "rh95": 14.430000305175781,
+        "quality_flag": 1,
+        "sensitivity": 0.9924229979515076,
+        "longitude": 76.82361812191793,
+        "latitude": 9.462075204803842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83044464257613,
+          9.461587639032638
+        ]
+      },
+      "properties": {
+        "rh98": 21.43000030517578,
+        "rh95": 20.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9920639991760254,
+        "longitude": 76.83044464257613,
+        "latitude": 9.461587639032638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82429624697986,
+          9.461167630754902
+        ]
+      },
+      "properties": {
+        "rh98": 17.420000076293945,
+        "rh95": 16.489999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9972860217094421,
+        "longitude": 76.82429624697986,
+        "latitude": 9.461167630754902
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83089750960822,
+          9.461133253499371
+        ]
+      },
+      "properties": {
+        "rh98": 32.869999,
+        "rh95": 31.370001,
+        "quality_flag": 1,
+        "sensitivity": 0.9906489849090576,
+        "longitude": 76.83089750960822,
+        "latitude": 9.461133253499371
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82452268522182,
+          9.460940441289338
+        ]
+      },
+      "properties": {
+        "rh98": 16.75,
+        "rh95": 14.65999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9945610165596008,
+        "longitude": 76.82452268522182,
+        "latitude": 9.460940441289338
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83112274648096,
+          9.460680055319102
+        ]
+      },
+      "properties": {
+        "rh98": 20.790001,
+        "rh95": 19.780001,
+        "quality_flag": 1,
+        "sensitivity": 0.9875069856643677,
+        "longitude": 76.83112274648096,
+        "latitude": 9.460680055319102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82474793115675,
+          9.460487245646211
+        ]
+      },
+      "properties": {
+        "rh98": 15.329999923706055,
+        "rh95": 14.319999694824219,
+        "quality_flag": 1,
+        "sensitivity": 0.9913600087165833,
+        "longitude": 76.82474793115675,
+        "latitude": 9.460487245646211
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82520080591826,
+          9.460032866301768
+        ]
+      },
+      "properties": {
+        "rh98": 18.43000030517578,
+        "rh95": 17.239999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9860380291938782,
+        "longitude": 76.82520080591826,
+        "latitude": 9.460032866301768
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83180084703099,
+          9.459772470922713
+        ]
+      },
+      "properties": {
+        "rh98": 17.760000228881836,
+        "rh95": 16.75,
+        "quality_flag": 1,
+        "sensitivity": 0.9908199906349182,
+        "longitude": 76.83180084703099,
+        "latitude": 9.459772470922713
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82542605051714,
+          9.459579670479684
+        ]
+      },
+      "properties": {
+        "rh98": 15.739999771118164,
+        "rh95": 14.84000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.988099992275238,
+        "longitude": 76.82542605051714,
+        "latitude": 9.459579670479684
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83225251329381,
+          9.459092079228459
+        ]
+      },
+      "properties": {
+        "rh98": 18.809999,
+        "rh95": 17.56999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9886720180511475,
+        "longitude": 76.83225251329381,
+        "latitude": 9.459092079228459
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82610416652251,
+          9.458672094628307
+        ]
+      },
+      "properties": {
+        "rh98": 17.870001,
+        "rh95": 17.010000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.991113007068634,
+        "longitude": 76.82610416652251,
+        "latitude": 9.458672094628307
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83270537486271,
+          9.458637692366578
+        ]
+      },
+      "properties": {
+        "rh98": 14.8100004196167,
+        "rh95": 13.90999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9842820167541504,
+        "longitude": 76.83270537486271,
+        "latitude": 9.458637692366578
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83293060814495,
+          9.458184493719667
+        ]
+      },
+      "properties": {
+        "rh98": 21.649999618530273,
+        "rh95": 20.639999,
+        "quality_flag": 1,
+        "sensitivity": 0.989205002784729,
+        "longitude": 76.83293060814495,
+        "latitude": 9.458184493719667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82655584437563,
+          9.457991708384146
+        ]
+      },
+      "properties": {
+        "rh98": 20.68000030517578,
+        "rh95": 19.739999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9908909797668457,
+        "longitude": 76.82655584437563,
+        "latitude": 9.457991708384146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83338346769524,
+          9.45773010635354
+        ]
+      },
+      "properties": {
+        "rh98": 28.049999,
+        "rh95": 27.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.9883430004119873,
+        "longitude": 76.83338346769524,
+        "latitude": 9.45773010635354
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.827008713674,
+          9.457537327707955
+        ]
+      },
+      "properties": {
+        "rh98": 15.479999542236328,
+        "rh95": 14.6899995803833,
+        "quality_flag": 1,
+        "sensitivity": 0.989408016204834,
+        "longitude": 76.827008713674,
+        "latitude": 9.457537327707955
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83360869964253,
+          9.457276907529069
+        ]
+      },
+      "properties": {
+        "rh98": 18.65999984741211,
+        "rh95": 17.90999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9845690131187439,
+        "longitude": 76.83360869964253,
+        "latitude": 9.457276907529069
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82723395468156,
+          9.457084131416957
+        ]
+      },
+      "properties": {
+        "rh98": 24.379999,
+        "rh95": 22.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9891579747200012,
+        "longitude": 76.82723395468156,
+        "latitude": 9.457084131416957
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82745919518479,
+          9.456630935081614
+        ]
+      },
+      "properties": {
+        "rh98": 33.240002,
+        "rh95": 32.119999,
+        "quality_flag": 1,
+        "sensitivity": 0.9894269704818726,
+        "longitude": 76.82745919518479,
+        "latitude": 9.456630935081614
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82791206163364,
+          9.456176553765964
+        ]
+      },
+      "properties": {
+        "rh98": 20.979999542236328,
+        "rh95": 19.93000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.99720698595047,
+        "longitude": 76.82791206163364,
+        "latitude": 9.456176553765964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82813849441278,
+          9.455949362968969
+        ]
+      },
+      "properties": {
+        "rh98": 23.329999923706055,
+        "rh95": 22.25,
+        "quality_flag": 1,
+        "sensitivity": 0.9911710023880005,
+        "longitude": 76.82813849441278,
+        "latitude": 9.455949362968969
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82836373316542,
+          9.455496166388297
+        ]
+      },
+      "properties": {
+        "rh98": 26.100000381469727,
+        "rh95": 23.93000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9924600124359131,
+        "longitude": 76.82836373316542,
+        "latitude": 9.455496166388297
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8288165970024,
+          9.455041784382082
+        ]
+      },
+      "properties": {
+        "rh98": 17.870001,
+        "rh95": 16.530001,
+        "quality_flag": 1,
+        "sensitivity": 0.9923620223999023,
+        "longitude": 76.8288165970024,
+        "latitude": 9.455041784382082
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82904183442011,
+          9.454588587623265
+        ]
+      },
+      "properties": {
+        "rh98": 18.25,
+        "rh95": 17.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9898689985275269,
+        "longitude": 76.82904183442011,
+        "latitude": 9.454588587623265
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82949469623917,
+          9.454134205112291
+        ]
+      },
+      "properties": {
+        "rh98": 25.280001,
+        "rh95": 24.190001,
+        "quality_flag": 1,
+        "sensitivity": 0.9897580146789551,
+        "longitude": 76.82949469623917,
+        "latitude": 9.454134205112291
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82971993232218,
+          9.453681008175483
+        ]
+      },
+      "properties": {
+        "rh98": 28.829999923706055,
+        "rh95": 27.969999,
+        "quality_flag": 1,
+        "sensitivity": 0.9898859858512878,
+        "longitude": 76.82971993232218,
+        "latitude": 9.453681008175483
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82994516790122,
+          9.45322781119454
+        ]
+      },
+      "properties": {
+        "rh98": 22.43000030517578,
+        "rh95": 21.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9883270263671875,
+        "longitude": 76.82994516790122,
+        "latitude": 9.45322781119454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83039922157909,
+          9.452999433513245
+        ]
+      },
+      "properties": {
+        "rh98": 24.040001,
+        "rh95": 21.870001,
+        "quality_flag": 1,
+        "sensitivity": 0.9848799705505371,
+        "longitude": 76.83039922157909,
+        "latitude": 9.452999433513245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83062445591236,
+          9.452546236331758
+        ]
+      },
+      "properties": {
+        "rh98": 27.299999,
+        "rh95": 25.950001,
+        "quality_flag": 1,
+        "sensitivity": 0.9893640279769897,
+        "longitude": 76.83062445591236,
+        "latitude": 9.452546236331758
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83084968974177,
+          9.45209303910622
+        ]
+      },
+      "properties": {
+        "rh98": 21.010000228881836,
+        "rh95": 19.780001,
+        "quality_flag": 1,
+        "sensitivity": 0.991008996963501,
+        "longitude": 76.83084968974177,
+        "latitude": 9.45209303910622
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83130254610182,
+          9.451638655267594
+        ]
+      },
+      "properties": {
+        "rh98": 23.370001,
+        "rh95": 22.43000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9887080192565918,
+        "longitude": 76.83130254610182,
+        "latitude": 9.451638655267594
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81533709936117,
+          9.489013716797311
+        ]
+      },
+      "properties": {
+        "rh98": 12.279999732971191,
+        "rh95": 11.489999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.982679009437561,
+        "longitude": 76.81533709936117,
+        "latitude": 9.489013716797311
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81624055777912,
+          9.48765295117798
+        ]
+      },
+      "properties": {
+        "rh98": 19.809999,
+        "rh95": 18.870001,
+        "quality_flag": 1,
+        "sensitivity": 0.9933680295944214,
+        "longitude": 76.81624055777912,
+        "latitude": 9.48765295117798
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81646582635614,
+          9.487199756207508
+        ]
+      },
+      "properties": {
+        "rh98": 18.729999542236328,
+        "rh95": 17.899999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9849349856376648,
+        "longitude": 76.81646582635614,
+        "latitude": 9.487199756207508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8169199326566,
+          9.48697138634445
+        ]
+      },
+      "properties": {
+        "rh98": 18.84000015258789,
+        "rh95": 17.75,
+        "quality_flag": 1,
+        "sensitivity": 0.986066997051239,
+        "longitude": 76.8169199326566,
+        "latitude": 9.48697138634445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81714519998216,
+          9.486518191169866
+        ]
+      },
+      "properties": {
+        "rh98": 17.940001,
+        "rh95": 17.190001,
+        "quality_flag": 1,
+        "sensitivity": 0.9824000000953674,
+        "longitude": 76.81714519998216,
+        "latitude": 9.486518191169866
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81737046680101,
+          9.486064995949812
+        ]
+      },
+      "properties": {
+        "rh98": 16.93000030517578,
+        "rh95": 15.619999885559082,
+        "quality_flag": 1,
+        "sensitivity": 0.9880049824714661,
+        "longitude": 76.81737046680101,
+        "latitude": 9.486064995949812
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80075094405652,
+          9.485924869434179
+        ]
+      },
+      "properties": {
+        "rh98": 17.75,
+        "rh95": 16.25,
+        "quality_flag": 1,
+        "sensitivity": 0.9854900240898132,
+        "longitude": 76.80075094405652,
+        "latitude": 9.485924869434179
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81804864570627,
+          9.485157423252614
+        ]
+      },
+      "properties": {
+        "rh98": 15.539999961853027,
+        "rh95": 14.829999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9835709929466248,
+        "longitude": 76.81804864570627,
+        "latitude": 9.485157423252614
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81895327608287,
+          9.484022660752887
+        ]
+      },
+      "properties": {
+        "rh98": 22.43000030517578,
+        "rh95": 20.299999,
+        "quality_flag": 1,
+        "sensitivity": 0.9817219972610474,
+        "longitude": 76.81895327608287,
+        "latitude": 9.484022660752887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79800619480875,
+          9.483452810874317
+        ]
+      },
+      "properties": {
+        "rh98": 14.789999961853027,
+        "rh95": 13.890000343322754,
+        "quality_flag": 1,
+        "sensitivity": 0.9855300188064575,
+        "longitude": 76.79800619480875,
+        "latitude": 9.483452810874317
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8025591525033,
+          9.483429402149252
+        ]
+      },
+      "properties": {
+        "rh98": 17.040001,
+        "rh95": 16.209999,
+        "quality_flag": 1,
+        "sensitivity": 0.9800789952278137,
+        "longitude": 76.8025591525033,
+        "latitude": 9.483429402149252
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80483562693951,
+          9.483417675614975
+        ]
+      },
+      "properties": {
+        "rh98": 18.450001,
+        "rh95": 17.860001,
+        "quality_flag": 1,
+        "sensitivity": 0.9878910183906555,
+        "longitude": 76.80483562693951,
+        "latitude": 9.483417675614975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79686089393132,
+          9.48210259802268
+        ]
+      },
+      "properties": {
+        "rh98": 18.350000381469727,
+        "rh95": 17.530001,
+        "quality_flag": 1,
+        "sensitivity": 0.982384979724884,
+        "longitude": 76.79686089393132,
+        "latitude": 9.48210259802268
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79708618807928,
+          9.481649411333775
+        ]
+      },
+      "properties": {
+        "rh98": 29.360001,
+        "rh95": 28.43000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9941139817237854,
+        "longitude": 76.79708618807928,
+        "latitude": 9.481649411333775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82076132767223,
+          9.481527125553981
+        ]
+      },
+      "properties": {
+        "rh98": 24.040001,
+        "rh95": 23.260000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9864500164985657,
+        "longitude": 76.82076132767223,
+        "latitude": 9.481527125553981
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79981441618229,
+          9.48095735616051
+        ]
+      },
+      "properties": {
+        "rh98": 7.21999979019165,
+        "rh95": 6.590000152587891,
+        "quality_flag": 1,
+        "sensitivity": 0.9936259984970093,
+        "longitude": 76.79981441618229,
+        "latitude": 9.48095735616051
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.7977644212891,
+          9.480741869419818
+        ]
+      },
+      "properties": {
+        "rh98": 16.06999969482422,
+        "rh95": 15.390000343322754,
+        "quality_flag": 1,
+        "sensitivity": 0.98785400390625,
+        "longitude": 76.7977644212891,
+        "latitude": 9.480741869419818
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80003970562795,
+          9.480504168399113
+        ]
+      },
+      "properties": {
+        "rh98": 10.59000015258789,
+        "rh95": 10.029999732971191,
+        "quality_flag": 1,
+        "sensitivity": 0.982109010219574,
+        "longitude": 76.80003970562795,
+        "latitude": 9.480504168399113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80026499456645,
+          9.480050980591278
+        ]
+      },
+      "properties": {
+        "rh98": 13.850000381469727,
+        "rh95": 13.180000305175781,
+        "quality_flag": 1,
+        "sensitivity": 0.981315016746521,
+        "longitude": 76.80026499456645,
+        "latitude": 9.480050980591278
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79866911945793,
+          9.479607148820064
+        ]
+      },
+      "properties": {
+        "rh98": 27.530001,
+        "rh95": 26.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9875829815864563,
+        "longitude": 76.79866911945793,
+        "latitude": 9.479607148820064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82234409824444,
+          9.479484782179977
+        ]
+      },
+      "properties": {
+        "rh98": 19.959999,
+        "rh95": 18.879999,
+        "quality_flag": 1,
+        "sensitivity": 0.9810349941253662,
+        "longitude": 76.82234409824444,
+        "latitude": 9.479484782179977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80549610939353,
+          9.479119998219737
+        ]
+      },
+      "properties": {
+        "rh98": 91.580002,
+        "rh95": 90.830002,
+        "quality_flag": 1,
+        "sensitivity": 0.985588014125824,
+        "longitude": 76.80549610939353,
+        "latitude": 9.479119998219737
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8077725517196,
+          9.479108257883182
+        ]
+      },
+      "properties": {
+        "rh98": 16.579999923706055,
+        "rh95": 16.020000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9811429977416992,
+        "longitude": 76.8077725517196,
+        "latitude": 9.479108257883182
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82256935475921,
+          9.479031585580758
+        ]
+      },
+      "properties": {
+        "rh98": 26.739999771118164,
+        "rh95": 25.770000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9806169867515564,
+        "longitude": 76.82256935475921,
+        "latitude": 9.479031585580758
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79957263412145,
+          9.478246417896118
+        ]
+      },
+      "properties": {
+        "rh98": 16.889999,
+        "rh95": 15.84000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9912289977073669,
+        "longitude": 76.79957263412145,
+        "latitude": 9.478246417896118
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80184789887353,
+          9.478008708371053
+        ]
+      },
+      "properties": {
+        "rh98": 11.640000343322754,
+        "rh95": 10.850000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9871860146522522,
+        "longitude": 76.80184789887353,
+        "latitude": 9.478008708371053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.806400775127,
+          9.477985263046206
+        ]
+      },
+      "properties": {
+        "rh98": 19.620001,
+        "rh95": 18.540001,
+        "quality_flag": 1,
+        "sensitivity": 0.9821419715881348,
+        "longitude": 76.806400775127,
+        "latitude": 9.477985263046206
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79979792281333,
+          9.477793230492992
+        ]
+      },
+      "properties": {
+        "rh98": 24.459999,
+        "rh95": 23.260000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.984483003616333,
+        "longitude": 76.79979792281333,
+        "latitude": 9.477793230492992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80230082797104,
+          9.477554349127189
+        ]
+      },
+      "properties": {
+        "rh98": 14.40999984741211,
+        "rh95": 13.699999809265137,
+        "quality_flag": 1,
+        "sensitivity": 0.982807993888855,
+        "longitude": 76.80230082797104,
+        "latitude": 9.477554349127189
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79455740028381,
+          9.476916049712658
+        ]
+      },
+      "properties": {
+        "rh98": 16.549999,
+        "rh95": 15.800000190734863,
+        "quality_flag": 1,
+        "sensitivity": 0.9879339933395386,
+        "longitude": 76.79455740028381,
+        "latitude": 9.476916049712658
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80958067610455,
+          9.476612769480449
+        ]
+      },
+      "properties": {
+        "rh98": 20.510000228881836,
+        "rh95": 19.90999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9837480187416077,
+        "longitude": 76.80958067610455,
+        "latitude": 9.476612769480449
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82460499762283,
+          9.476534855526216
+        ]
+      },
+      "properties": {
+        "rh98": 33.110001,
+        "rh95": 31.760000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9880260229110718,
+        "longitude": 76.82460499762283,
+        "latitude": 9.476534855526216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79296154288694,
+          9.47647218780992
+        ]
+      },
+      "properties": {
+        "rh98": 19.170000076293945,
+        "rh95": 18.459999,
+        "quality_flag": 1,
+        "sensitivity": 0.9841169714927673,
+        "longitude": 76.79296154288694,
+        "latitude": 9.47647218780992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80320550263318,
+          9.476419620924094
+        ]
+      },
+      "properties": {
+        "rh98": 16.850000381469727,
+        "rh95": 15.979999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9808400273323059,
+        "longitude": 76.80320550263318,
+        "latitude": 9.476419620924094
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82483024970404,
+          9.476081658319314
+        ]
+      },
+      "properties": {
+        "rh98": 19.139999,
+        "rh95": 18.280001,
+        "quality_flag": 1,
+        "sensitivity": 0.9874860048294067,
+        "longitude": 76.82483024970404,
+        "latitude": 9.476081658319314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79318684033699,
+          9.476019003225247
+        ]
+      },
+      "properties": {
+        "rh98": 25.90999984741211,
+        "rh95": 24.969999,
+        "quality_flag": 1,
+        "sensitivity": 0.9804589748382568,
+        "longitude": 76.79318684033699,
+        "latitude": 9.476019003225247
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8013808224399,
+          9.475750961542753
+        ]
+      },
+      "properties": {
+        "rh98": 14.270000457763672,
+        "rh95": 13.59000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9910969734191895,
+        "longitude": 76.8013808224399,
+        "latitude": 9.475750961542753
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82505550127956,
+          9.475628461067595
+        ]
+      },
+      "properties": {
+        "rh98": 16.399999618530273,
+        "rh95": 15.619999885559082,
+        "quality_flag": 1,
+        "sensitivity": 0.984112024307251,
+        "longitude": 76.82505550127956,
+        "latitude": 9.475628461067595
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80365606760816,
+          9.475513243519885
+        ]
+      },
+      "properties": {
+        "rh98": 15.90999984741211,
+        "rh95": 15.229999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9832080006599426,
+        "longitude": 76.80365606760816,
+        "latitude": 9.475513243519885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80843654805024,
+          9.47548860613892
+        ]
+      },
+      "properties": {
+        "rh98": 19.549999,
+        "rh95": 18.870001,
+        "quality_flag": 1,
+        "sensitivity": 0.9837440252304077,
+        "longitude": 76.80843654805024,
+        "latitude": 9.47548860613892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79568739646916,
+          9.475328151549425
+        ]
+      },
+      "properties": {
+        "rh98": 14.380000114440918,
+        "rh95": 13.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9835889935493469,
+        "longitude": 76.79568739646916,
+        "latitude": 9.475328151549425
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82550839160797,
+          9.475174078038409
+        ]
+      },
+      "properties": {
+        "rh98": 17.489999771118164,
+        "rh95": 16.139999,
+        "quality_flag": 1,
+        "sensitivity": 0.9822540283203125,
+        "longitude": 76.82550839160797,
+        "latitude": 9.475174078038409
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79136099996038,
+          9.475124277562545
+        ]
+      },
+      "properties": {
+        "rh98": 24.940001,
+        "rh95": 23.93000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9857900142669678,
+        "longitude": 76.79136099996038,
+        "latitude": 9.475124277562545
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80206021312806,
+          9.475069424012636
+        ]
+      },
+      "properties": {
+        "rh98": 23.59000015258789,
+        "rh95": 22.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9872589707374573,
+        "longitude": 76.80206021312806,
+        "latitude": 9.475069424012636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80866182291143,
+          9.475035415462541
+        ]
+      },
+      "properties": {
+        "rh98": 18.459999,
+        "rh95": 17.709999,
+        "quality_flag": 1,
+        "sensitivity": 0.9833800196647644,
+        "longitude": 76.80866182291143,
+        "latitude": 9.475035415462541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79409154630872,
+          9.474884293669747
+        ]
+      },
+      "properties": {
+        "rh98": 17.520000457763672,
+        "rh95": 15.390000343322754,
+        "quality_flag": 1,
+        "sensitivity": 0.9839950203895569,
+        "longitude": 76.79409154630872,
+        "latitude": 9.474884293669747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79158629915618,
+          9.474671093748979
+        ]
+      },
+      "properties": {
+        "rh98": 23.860001,
+        "rh95": 22.579999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9906160235404968,
+        "longitude": 76.79158629915618,
+        "latitude": 9.474671093748979
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80456073307043,
+          9.474378513511708
+        ]
+      },
+      "properties": {
+        "rh98": 16.959999,
+        "rh95": 16.129999,
+        "quality_flag": 1,
+        "sensitivity": 0.9817990064620972,
+        "longitude": 76.80456073307043,
+        "latitude": 9.474378513511708
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79476977852481,
+          9.47397675822687
+        ]
+      },
+      "properties": {
+        "rh98": 25.829999923706055,
+        "rh95": 24.520000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.980463981628418,
+        "longitude": 76.79476977852481,
+        "latitude": 9.47397675822687
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79226453855307,
+          9.473763562007639
+        ]
+      },
+      "properties": {
+        "rh98": 17.489999771118164,
+        "rh95": 16.549999,
+        "quality_flag": 1,
+        "sensitivity": 0.9805799722671509,
+        "longitude": 76.79226453855307,
+        "latitude": 9.473763562007639
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82914223912428,
+          9.473573048775778
+        ]
+      },
+      "properties": {
+        "rh98": 11.079999923706055,
+        "rh95": 10.510000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9851499795913696,
+        "longitude": 76.82914223912428,
+        "latitude": 9.473573048775778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79499507236865,
+          9.473523573157443
+        ]
+      },
+      "properties": {
+        "rh98": 28.420000076293945,
+        "rh95": 27.329999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.984516978263855,
+        "longitude": 76.79499507236865,
+        "latitude": 9.473523573157443
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80979055725908,
+          9.473221477012975
+        ]
+      },
+      "properties": {
+        "rh98": 18.239999771118164,
+        "rh95": 17.600000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9844759702682495,
+        "longitude": 76.80979055725908,
+        "latitude": 9.473221477012975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.826863470317,
+          9.473132909761267
+        ]
+      },
+      "properties": {
+        "rh98": 24.68000030517578,
+        "rh95": 23.370001,
+        "quality_flag": 1,
+        "sensitivity": 0.9922099709510803,
+        "longitude": 76.826863470317,
+        "latitude": 9.473132909761267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81024465297288,
+          9.472993118246764
+        ]
+      },
+      "properties": {
+        "rh98": 19.059999,
+        "rh95": 18.09000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.983223021030426,
+        "longitude": 76.81024465297288,
+        "latitude": 9.472993118246764
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79294277458533,
+          9.472856029566836
+        ]
+      },
+      "properties": {
+        "rh98": 16.329999923706055,
+        "rh95": 14.899999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.98191899061203,
+        "longitude": 76.79294277458533,
+        "latitude": 9.472856029566836
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82731635517287,
+          9.472678525396613
+        ]
+      },
+      "properties": {
+        "rh98": 15.319999694824219,
+        "rh95": 14.1899995803833,
+        "quality_flag": 1,
+        "sensitivity": 0.9838809967041016,
+        "longitude": 76.82731635517287,
+        "latitude": 9.472678525396613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79316924348157,
+          9.472628855227827
+        ]
+      },
+      "properties": {
+        "rh98": 18.129999,
+        "rh95": 17.600000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9936739802360535,
+        "longitude": 76.79316924348157,
+        "latitude": 9.472628855227827
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8038683687289,
+          9.472573960812802
+        ]
+      },
+      "properties": {
+        "rh98": 16.889999,
+        "rh95": 16.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.986627995967865,
+        "longitude": 76.8038683687289,
+        "latitude": 9.472573960812802
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81274631692462,
+          9.472528162537502
+        ]
+      },
+      "properties": {
+        "rh98": 17.260000228881836,
+        "rh95": 16.389999,
+        "quality_flag": 1,
+        "sensitivity": 0.9860150218009949,
+        "longitude": 76.81274631692462,
+        "latitude": 9.472528162537502
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79589976652063,
+          9.472388861085825
+        ]
+      },
+      "properties": {
+        "rh98": 17.780001,
+        "rh95": 16.770000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9859089851379395,
+        "longitude": 76.79589976652063,
+        "latitude": 9.472388861085825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81069519498492,
+          9.472086735892228
+        ]
+      },
+      "properties": {
+        "rh98": 14.75,
+        "rh95": 13.850000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9801440238952637,
+        "longitude": 76.81069519498492,
+        "latitude": 9.472086735892228
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81114810398014,
+          9.471632368674344
+        ]
+      },
+      "properties": {
+        "rh98": 15.949999809265137,
+        "rh95": 15.130000114440918,
+        "quality_flag": 1,
+        "sensitivity": 0.9801819920539856,
+        "longitude": 76.81114810398014,
+        "latitude": 9.471632368674344
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82139181701238,
+          9.471579297140353
+        ]
+      },
+      "properties": {
+        "rh98": 23.149999618530273,
+        "rh95": 21.760000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9843519926071167,
+        "longitude": 76.82139181701238,
+        "latitude": 9.471579297140353
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82822092561675,
+          9.471543750047745
+        ]
+      },
+      "properties": {
+        "rh98": 8.869999885559082,
+        "rh95": 7.75,
+        "quality_flag": 1,
+        "sensitivity": 0.9869880080223083,
+        "longitude": 76.82822092561675,
+        "latitude": 9.471543750047745
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79657798965633,
+          9.47148132380528
+        ]
+      },
+      "properties": {
+        "rh98": 16.399999618530273,
+        "rh95": 15.460000038146973,
+        "quality_flag": 1,
+        "sensitivity": 0.9828540086746216,
+        "longitude": 76.79657798965633,
+        "latitude": 9.47148132380528
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80682178101678,
+          9.471428678701976
+        ]
+      },
+      "properties": {
+        "rh98": 18.420000076293945,
+        "rh95": 17.520000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9818080067634583,
+        "longitude": 76.80682178101678,
+        "latitude": 9.471428678701976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.7902017034558,
+          9.47106190933761
+        ]
+      },
+      "properties": {
+        "rh98": 20.559999,
+        "rh95": 19.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.9832059741020203,
+        "longitude": 76.7902017034558,
+        "latitude": 9.47106190933761
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81387620783522,
+          9.470940223539564
+        ]
+      },
+      "properties": {
+        "rh98": 16.690001,
+        "rh95": 16.020000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9824960231781006,
+        "longitude": 76.81387620783522,
+        "latitude": 9.470940223539564
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82184232590504,
+          9.470672906201967
+        ]
+      },
+      "properties": {
+        "rh98": 24.68000030517578,
+        "rh95": 23.81999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9801369905471802,
+        "longitude": 76.82184232590504,
+        "latitude": 9.470672906201967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83140304295867,
+          9.470623095512654
+        ]
+      },
+      "properties": {
+        "rh98": 26.459999,
+        "rh95": 25.600000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.981793999671936,
+        "longitude": 76.83140304295867,
+        "latitude": 9.470623095512654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79907732677991,
+          9.47056444591024
+        ]
+      },
+      "properties": {
+        "rh98": 16.700001,
+        "rh95": 15.949999809265137,
+        "quality_flag": 1,
+        "sensitivity": 0.9804700016975403,
+        "longitude": 76.79907732677991,
+        "latitude": 9.47056444591024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81432911064834,
+          9.470485853244003
+        ]
+      },
+      "properties": {
+        "rh98": 15.5,
+        "rh95": 14.930000305175781,
+        "quality_flag": 1,
+        "sensitivity": 0.9810919761657715,
+        "longitude": 76.81432911064834,
+        "latitude": 9.470485853244003
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79088111279113,
+          9.470380390940464
+        ]
+      },
+      "properties": {
+        "rh98": 12.920000076293945,
+        "rh95": 12.170000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9832839965820312,
+        "longitude": 76.79088111279113,
+        "latitude": 9.470380390940464
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79748267374946,
+          9.470346609473777
+        ]
+      },
+      "properties": {
+        "rh98": 18.459999,
+        "rh95": 17.780001,
+        "quality_flag": 1,
+        "sensitivity": 0.9891610145568848,
+        "longitude": 76.79748267374946,
+        "latitude": 9.470346609473777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82229521599697,
+          9.470218527632301
+        ]
+      },
+      "properties": {
+        "rh98": 21.979999542236328,
+        "rh95": 21.079999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9944329857826233,
+        "longitude": 76.82229521599697,
+        "latitude": 9.470218527632301
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82912429426725,
+          9.470182968007872
+        ]
+      },
+      "properties": {
+        "rh98": 29.770000457763672,
+        "rh95": 28.649999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9894829988479614,
+        "longitude": 76.82912429426725,
+        "latitude": 9.470182968007872
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8056764998364,
+          9.470078492801111
+        ]
+      },
+      "properties": {
+        "rh98": 18.09000015258789,
+        "rh95": 17.34000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9862639904022217,
+        "longitude": 76.8056764998364,
+        "latitude": 9.470078492801111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81227800106578,
+          9.47004443392859
+        ]
+      },
+      "properties": {
+        "rh98": 13.180000305175781,
+        "rh95": 12.470000267028809,
+        "quality_flag": 1,
+        "sensitivity": 0.9818549752235413,
+        "longitude": 76.81227800106578,
+        "latitude": 9.47004443392859
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82252166059696,
+          9.469991338207691
+        ]
+      },
+      "properties": {
+        "rh98": 22.360001,
+        "rh95": 21.649999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9871169924736023,
+        "longitude": 76.82252166059696,
+        "latitude": 9.469991338207691
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80590177646705,
+          9.469625303749833
+        ]
+      },
+      "properties": {
+        "rh98": 19.399999618530273,
+        "rh95": 18.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9910020232200623,
+        "longitude": 76.80590177646705,
+        "latitude": 9.469625303749833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8147796389214,
+          9.469579468127607
+        ]
+      },
+      "properties": {
+        "rh98": 13.399999618530273,
+        "rh95": 12.649999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9812430143356323,
+        "longitude": 76.8147796389214,
+        "latitude": 9.469579468127607
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8227469130364,
+          9.469538142468634
+        ]
+      },
+      "properties": {
+        "rh98": 20.600000381469727,
+        "rh95": 19.700001,
+        "quality_flag": 1,
+        "sensitivity": 0.9946280121803284,
+        "longitude": 76.8227469130364,
+        "latitude": 9.469538142468634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80681114710066,
+          9.469394604764146
+        ]
+      },
+      "properties": {
+        "rh98": 10.779999732971191,
+        "rh95": 10.180000305175781,
+        "quality_flag": 1,
+        "sensitivity": 0.9915210008621216,
+        "longitude": 76.80681114710066,
+        "latitude": 9.469394604764146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80840461103317,
+          9.469386390454643
+        ]
+      },
+      "properties": {
+        "rh98": 15.010000228881836,
+        "rh95": 14.300000190734863,
+        "quality_flag": 1,
+        "sensitivity": 0.99269700050354,
+        "longitude": 76.80840461103317,
+        "latitude": 9.469386390454643
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80612705259152,
+          9.469172114652663
+        ]
+      },
+      "properties": {
+        "rh98": 19.920000076293945,
+        "rh95": 19.100000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9884520173072815,
+        "longitude": 76.80612705259152,
+        "latitude": 9.469172114652663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81295617174172,
+          9.46913687369063
+        ]
+      },
+      "properties": {
+        "rh98": 20.520000457763672,
+        "rh95": 19.440001,
+        "quality_flag": 1,
+        "sensitivity": 0.9801719784736633,
+        "longitude": 76.81295617174172,
+        "latitude": 9.46913687369063
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82319980051211,
+          9.469083763205001
+        ]
+      },
+      "properties": {
+        "rh98": 20.219999,
+        "rh95": 19.510000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9863020181655884,
+        "longitude": 76.82319980051211,
+        "latitude": 9.469083763205001
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83002885290968,
+          9.469048190189824
+        ]
+      },
+      "properties": {
+        "rh98": 18.15999984741211,
+        "rh95": 13.40999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9835360050201416,
+        "longitude": 76.83002885290968,
+        "latitude": 9.469048190189824
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.806579965616,
+          9.468717752860234
+        ]
+      },
+      "properties": {
+        "rh98": 17.670000076293945,
+        "rh95": 16.959999,
+        "quality_flag": 1,
+        "sensitivity": 0.9877889752388,
+        "longitude": 76.806579965616,
+        "latitude": 9.468717752860234
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81363433905739,
+          9.468229312761709
+        ]
+      },
+      "properties": {
+        "rh98": 23.479999542236328,
+        "rh95": 22.020000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9836140275001526,
+        "longitude": 76.81363433905739,
+        "latitude": 9.468229312761709
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82365030221038,
+          9.468177371322668
+        ]
+      },
+      "properties": {
+        "rh98": 16.959999,
+        "rh95": 15.050000190734863,
+        "quality_flag": 1,
+        "sensitivity": 0.9888499975204468,
+        "longitude": 76.82365030221038,
+        "latitude": 9.468177371322668
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83070696894734,
+          9.46814060467593
+        ]
+      },
+      "properties": {
+        "rh98": 18.989999771118164,
+        "rh95": 18.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9810410141944885,
+        "longitude": 76.83070696894734,
+        "latitude": 9.46814060467593
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79223523630206,
+          9.468113311374262
+        ]
+      },
+      "properties": {
+        "rh98": 23.889999,
+        "rh95": 22.879999,
+        "quality_flag": 1,
+        "sensitivity": 0.9805529713630676,
+        "longitude": 76.79223523630206,
+        "latitude": 9.468113311374262
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79268934182731,
+          9.467884974388896
+        ]
+      },
+      "properties": {
+        "rh98": 24.75,
+        "rh95": 23.510000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9907690286636353,
+        "longitude": 76.79268934182731,
+        "latitude": 9.467884974388896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79929084857136,
+          9.467851167711979
+        ]
+      },
+      "properties": {
+        "rh98": 13.8100004196167,
+        "rh95": 13.029999732971191,
+        "quality_flag": 1,
+        "sensitivity": 0.9883379936218262,
+        "longitude": 76.79929084857136,
+        "latitude": 9.467851167711979
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80703051468083,
+          9.467811374255454
+        ]
+      },
+      "properties": {
+        "rh98": 16.510000228881836,
+        "rh95": 15.880000114440918,
+        "quality_flag": 1,
+        "sensitivity": 0.9810140132904053,
+        "longitude": 76.80703051468083,
+        "latitude": 9.467811374255454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8138596035331,
+          9.467776120722293
+        ]
+      },
+      "properties": {
+        "rh98": 24.459999,
+        "rh95": 23.370001,
+        "quality_flag": 1,
+        "sensitivity": 0.9917190074920654,
+        "longitude": 76.8138596035331,
+        "latitude": 9.467776120722293
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82410318683252,
+          9.467722991416883
+        ]
+      },
+      "properties": {
+        "rh98": 20.040001,
+        "rh95": 19.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.9918699860572815,
+        "longitude": 76.82410318683252,
+        "latitude": 9.467722991416883
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83093220890007,
+          9.467687405879799
+        ]
+      },
+      "properties": {
+        "rh98": 28.010000228881836,
+        "rh95": 27.149999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9882029891014099,
+        "longitude": 76.83093220890007,
+        "latitude": 9.467687405879799
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81408605342178,
+          9.467548935978952
+        ]
+      },
+      "properties": {
+        "rh98": 15.84000015258789,
+        "rh95": 14.34000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.989175021648407,
+        "longitude": 76.81408605342178,
+        "latitude": 9.467548935978952
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82432962869775,
+          9.467495801324361
+        ]
+      },
+      "properties": {
+        "rh98": 20.75,
+        "rh95": 19.959999,
+        "quality_flag": 1,
+        "sensitivity": 0.9888089895248413,
+        "longitude": 76.82432962869775,
+        "latitude": 9.467495801324361
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79018297493046,
+          9.467445744498825
+        ]
+      },
+      "properties": {
+        "rh98": 19.059999,
+        "rh95": 18.15999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9831010103225708,
+        "longitude": 76.79018297493046,
+        "latitude": 9.467445744498825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79678448239693,
+          9.467411986536124
+        ]
+      },
+      "properties": {
+        "rh98": 20.34000015258789,
+        "rh95": 19.290001,
+        "quality_flag": 1,
+        "sensitivity": 0.9930480122566223,
+        "longitude": 76.79678448239693,
+        "latitude": 9.467411986536124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83115744834798,
+          9.467234207039379
+        ]
+      },
+      "properties": {
+        "rh98": 27.860001,
+        "rh95": 26.370001,
+        "quality_flag": 1,
+        "sensitivity": 0.9868029952049255,
+        "longitude": 76.83115744834798,
+        "latitude": 9.467234207039379
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81453895230739,
+          9.467094566212094
+        ]
+      },
+      "properties": {
+        "rh98": 16.030001,
+        "rh95": 15.020000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9929460287094116,
+        "longitude": 76.81453895230739,
+        "latitude": 9.467094566212094
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83161032024331,
+          9.466779819503461
+        ]
+      },
+      "properties": {
+        "rh98": 13.779999732971191,
+        "rh95": 12.619999885559082,
+        "quality_flag": 1,
+        "sensitivity": 0.9918550252914429,
+        "longitude": 76.83161032024331,
+        "latitude": 9.466779819503461
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81476421502877,
+          9.466641373923833
+        ]
+      },
+      "properties": {
+        "rh98": 17.75,
+        "rh95": 16.809999,
+        "quality_flag": 1,
+        "sensitivity": 0.9832850098609924,
+        "longitude": 76.81476421502877,
+        "latitude": 9.466641373923833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8318367557452,
+          9.466552625596254
+        ]
+      },
+      "properties": {
+        "rh98": 9.399999618530273,
+        "rh95": 7.940000057220459,
+        "quality_flag": 1,
+        "sensitivity": 0.9827029705047607,
+        "longitude": 76.8318367557452,
+        "latitude": 9.466552625596254
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80019433843604,
+          9.466490440476893
+        ]
+      },
+      "properties": {
+        "rh98": 14.75,
+        "rh95": 13.850000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9800419807434082,
+        "longitude": 76.80019433843604,
+        "latitude": 9.466490440476893
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8149894772446,
+          9.466188181590292
+        ]
+      },
+      "properties": {
+        "rh98": 20.860001,
+        "rh95": 18.729999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9916629791259766,
+        "longitude": 76.8149894772446,
+        "latitude": 9.466188181590292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80861333075386,
+          9.465769087984809
+        ]
+      },
+      "properties": {
+        "rh98": 36.25,
+        "rh95": 35.43000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9897890090942383,
+        "longitude": 76.80861333075386,
+        "latitude": 9.465769087984809
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82568588703954,
+          9.46568064701966
+        ]
+      },
+      "properties": {
+        "rh98": 23.06999969482422,
+        "rh95": 21.649999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9941570162773132,
+        "longitude": 76.82568588703954,
+        "latitude": 9.46568064701966
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83251486272113,
+          9.465645038283773
+        ]
+      },
+      "properties": {
+        "rh98": 14.789999961853027,
+        "rh95": 13.970000267028809,
+        "quality_flag": 1,
+        "sensitivity": 0.9883589744567871,
+        "longitude": 76.83251486272113,
+        "latitude": 9.465645038283773
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79153826654644,
+          9.465404678734567
+        ]
+      },
+      "properties": {
+        "rh98": 23.030001,
+        "rh95": 22.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.9826340079307556,
+        "longitude": 76.79153826654644,
+        "latitude": 9.465404678734567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81134139934828,
+          9.465076970059675
+        ]
+      },
+      "properties": {
+        "rh98": 23.399999618530273,
+        "rh95": 22.649999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9809039831161499,
+        "longitude": 76.81134139934828,
+        "latitude": 9.465076970059675
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80929150613412,
+          9.464861534397663
+        ]
+      },
+      "properties": {
+        "rh98": 25.950001,
+        "rh95": 24.530001,
+        "quality_flag": 1,
+        "sensitivity": 0.9846770167350769,
+        "longitude": 76.80929150613412,
+        "latitude": 9.464861534397663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83296533493483,
+          9.464738639712087
+        ]
+      },
+      "properties": {
+        "rh98": 9.550000190734863,
+        "rh95": 8.569999694824219,
+        "quality_flag": 1,
+        "sensitivity": 0.9806349873542786,
+        "longitude": 76.83296533493483,
+        "latitude": 9.464738639712087
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79904674753953,
+          9.464688206187892
+        ]
+      },
+      "properties": {
+        "rh98": 19.920000076293945,
+        "rh95": 19.25,
+        "quality_flag": 1,
+        "sensitivity": 0.9899179935455322,
+        "longitude": 76.79904674753953,
+        "latitude": 9.464688206187892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81634697472583,
+          9.464599062144188
+        ]
+      },
+      "properties": {
+        "rh98": 35.470001,
+        "rh95": 34.310001,
+        "quality_flag": 1,
+        "sensitivity": 0.9866840243339539,
+        "longitude": 76.81634697472583,
+        "latitude": 9.464599062144188
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83341820136354,
+          9.464284250846527
+        ]
+      },
+      "properties": {
+        "rh98": 20.75,
+        "rh95": 19.209999,
+        "quality_flag": 1,
+        "sensitivity": 0.9817230105400085,
+        "longitude": 76.83341820136354,
+        "latitude": 9.464284250846527
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81884856355553,
+          9.464134075570922
+        ]
+      },
+      "properties": {
+        "rh98": 17.59000015258789,
+        "rh95": 16.360001,
+        "quality_flag": 1,
+        "sensitivity": 0.9823139905929565,
+        "longitude": 76.81884856355553,
+        "latitude": 9.464134075570922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81019612904927,
+          9.463726797831546
+        ]
+      },
+      "properties": {
+        "rh98": 20.670000076293945,
+        "rh95": 19.700001,
+        "quality_flag": 1,
+        "sensitivity": 0.9809460043907166,
+        "longitude": 76.81019612904927,
+        "latitude": 9.463726797831546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81679749246935,
+          9.463692676573809
+        ]
+      },
+      "properties": {
+        "rh98": 17.860001,
+        "rh95": 16.889999,
+        "quality_flag": 1,
+        "sensitivity": 0.9823319911956787,
+        "longitude": 76.81679749246935,
+        "latitude": 9.463692676573809
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8111054799295,
+          9.463496091061048
+        ]
+      },
+      "properties": {
+        "rh98": 24.639999,
+        "rh95": 23.559999,
+        "quality_flag": 1,
+        "sensitivity": 0.9829859733581543,
+        "longitude": 76.8111054799295,
+        "latitude": 9.463496091061048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83432273204971,
+          9.463149467166398
+        ]
+      },
+      "properties": {
+        "rh98": 18.09000015258789,
+        "rh95": 16.959999,
+        "quality_flag": 1,
+        "sensitivity": 0.9850599765777588,
+        "longitude": 76.83432273204971,
+        "latitude": 9.463149467166398
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80450174113321,
+          9.463078087365078
+        ]
+      },
+      "properties": {
+        "rh98": 17.940001,
+        "rh95": 17.379999,
+        "quality_flag": 1,
+        "sensitivity": 0.9809370040893555,
+        "longitude": 76.80450174113321,
+        "latitude": 9.463078087365078
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79334647089894,
+          9.4629092638103
+        ]
+      },
+      "properties": {
+        "rh98": 25.469999,
+        "rh95": 23.81999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9855480194091797,
+        "longitude": 76.79334647089894,
+        "latitude": 9.4629092638103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81087429670153,
+          9.462819242606502
+        ]
+      },
+      "properties": {
+        "rh98": 17.670000076293945,
+        "rh95": 16.850000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9855419993400574,
+        "longitude": 76.81087429670153,
+        "latitude": 9.462819242606502
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82771905513417,
+          9.462731904741549
+        ]
+      },
+      "properties": {
+        "rh98": 15.770000457763672,
+        "rh95": 14.569999694824219,
+        "quality_flag": 1,
+        "sensitivity": 0.9843230247497559,
+        "longitude": 76.82771905513417,
+        "latitude": 9.462731904741549
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83454796481678,
+          9.462696267436069
+        ]
+      },
+      "properties": {
+        "rh98": 11.569999694824219,
+        "rh95": 10.670000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9829660058021545,
+        "longitude": 76.83454796481678,
+        "latitude": 9.462696267436069
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81770208473614,
+          9.462557925752389
+        ]
+      },
+      "properties": {
+        "rh98": 19.850000381469727,
+        "rh95": 18.200001,
+        "quality_flag": 1,
+        "sensitivity": 0.9872450232505798,
+        "longitude": 76.81770208473614,
+        "latitude": 9.462557925752389
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81109956295168,
+          9.462366052190848
+        ]
+      },
+      "properties": {
+        "rh98": 17.639999,
+        "rh95": 16.629999,
+        "quality_flag": 1,
+        "sensitivity": 0.9842579960823059,
+        "longitude": 76.81109956295168,
+        "latitude": 9.462366052190848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83477319707951,
+          9.462243067661763
+        ]
+      },
+      "properties": {
+        "rh98": 14.420000076293945,
+        "rh95": 13.369999885559082,
+        "quality_flag": 1,
+        "sensitivity": 0.987188994884491,
+        "longitude": 76.83477319707951,
+        "latitude": 9.462243067661763
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81132601212224,
+          9.462138869487438
+        ]
+      },
+      "properties": {
+        "rh98": 20.670000076293945,
+        "rh95": 19.59000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9894880056381226,
+        "longitude": 76.81132601212224,
+        "latitude": 9.462138869487438
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82839836343794,
+          9.462050330185663
+        ]
+      },
+      "properties": {
+        "rh98": 15.539999961853027,
+        "rh95": 14.300000190734863,
+        "quality_flag": 1,
+        "sensitivity": 0.9814580082893372,
+        "longitude": 76.82839836343794,
+        "latitude": 9.462050330185663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83522605804336,
+          9.461788677468292
+        ]
+      },
+      "properties": {
+        "rh98": 11.3100004196167,
+        "rh95": 10.220000267028809,
+        "quality_flag": 1,
+        "sensitivity": 0.9808019995689392,
+        "longitude": 76.83522605804336,
+        "latitude": 9.461788677468292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81838022821506,
+          9.461650360071426
+        ]
+      },
+      "properties": {
+        "rh98": 22.549999,
+        "rh95": 21.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9856529831886292,
+        "longitude": 76.81838022821506,
+        "latitude": 9.461650360071426
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.805859285019,
+          9.461489001535028
+        ]
+      },
+      "properties": {
+        "rh98": 25.469999,
+        "rh95": 24.459999,
+        "quality_flag": 1,
+        "sensitivity": 0.991424024105072,
+        "longitude": 76.805859285019,
+        "latitude": 9.461489001535028
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81860548323898,
+          9.461197166790551
+        ]
+      },
+      "properties": {
+        "rh98": 28.350000381469727,
+        "rh95": 26.700001,
+        "quality_flag": 1,
+        "sensitivity": 0.9864609837532043,
+        "longitude": 76.81860548323898,
+        "latitude": 9.461197166790551
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81222943806016,
+          9.460778122425662
+        ]
+      },
+      "properties": {
+        "rh98": 20.670000076293945,
+        "rh95": 18.610001,
+        "quality_flag": 1,
+        "sensitivity": 0.9806029796600342,
+        "longitude": 76.81222943806016,
+        "latitude": 9.460778122425662
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82930171363499,
+          9.46068955180355
+        ]
+      },
+      "properties": {
+        "rh98": 21.459999,
+        "rh95": 20.520000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9802129864692688,
+        "longitude": 76.82930171363499,
+        "latitude": 9.46068955180355
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8044887727861,
+          9.460591992589325
+        ]
+      },
+      "properties": {
+        "rh98": 23.959999,
+        "rh95": 22.950001,
+        "quality_flag": 1,
+        "sensitivity": 0.9806320071220398,
+        "longitude": 76.8044887727861,
+        "latitude": 9.460591992589325
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81928362202454,
+          9.460289600241817
+        ]
+      },
+      "properties": {
+        "rh98": 27.190001,
+        "rh95": 25.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9856989979743958,
+        "longitude": 76.81928362202454,
+        "latitude": 9.460289600241817
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82952695261817,
+          9.460236354296848
+        ]
+      },
+      "properties": {
+        "rh98": 18.950001,
+        "rh95": 17.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9808269739151001,
+        "longitude": 76.82952695261817,
+        "latitude": 9.460236354296848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8195100637124,
+          9.460062413490679
+        ]
+      },
+      "properties": {
+        "rh98": 36.369999,
+        "rh95": 35.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.982151985168457,
+        "longitude": 76.8195100637124,
+        "latitude": 9.460062413490679
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.7983391655732,
+          9.459945510637741
+        ]
+      },
+      "properties": {
+        "rh98": 18.530001,
+        "rh95": 17.709999,
+        "quality_flag": 1,
+        "sensitivity": 0.9800739884376526,
+        "longitude": 76.7983391655732,
+        "latitude": 9.459945510637741
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8069891852886,
+          9.459901084619665
+        ]
+      },
+      "properties": {
+        "rh98": 23.329999923706055,
+        "rh95": 22.469999,
+        "quality_flag": 1,
+        "sensitivity": 0.9827330112457275,
+        "longitude": 76.8069891852886,
+        "latitude": 9.459901084619665
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81290759531232,
+          9.459870565202845
+        ]
+      },
+      "properties": {
+        "rh98": 22.620001,
+        "rh95": 21.420000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9880130290985107,
+        "longitude": 76.81290759531232,
+        "latitude": 9.459870565202845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82975219109693,
+          9.459783156745893
+        ]
+      },
+      "properties": {
+        "rh98": 21.379999,
+        "rh95": 19.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9813389778137207,
+        "longitude": 76.82975219109693,
+        "latitude": 9.459783156745893
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81313404174993,
+          9.459643381829174
+        ]
+      },
+      "properties": {
+        "rh98": 24.309999,
+        "rh95": 23.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.982375979423523,
+        "longitude": 76.81313404174993,
+        "latitude": 9.459643381829174
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81541034619569,
+          9.459631615865423
+        ]
+      },
+      "properties": {
+        "rh98": 21.299999,
+        "rh95": 20.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9850729703903198,
+        "longitude": 76.81541034619569,
+        "latitude": 9.459631615865423
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81996294619717,
+          9.459608039709103
+        ]
+      },
+      "properties": {
+        "rh98": 25.31999969482422,
+        "rh95": 23.370001,
+        "quality_flag": 1,
+        "sensitivity": 0.9851700067520142,
+        "longitude": 76.81996294619717,
+        "latitude": 9.459608039709103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81358693373423,
+          9.459189014801941
+        ]
+      },
+      "properties": {
+        "rh98": 26.479999542236328,
+        "rh95": 25.129999,
+        "quality_flag": 1,
+        "sensitivity": 0.9877610206604004,
+        "longitude": 76.81358693373423,
+        "latitude": 9.459189014801941
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8201881981322,
+          9.459154846001029
+        ]
+      },
+      "properties": {
+        "rh98": 34.639999,
+        "rh95": 31.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9876869916915894,
+        "longitude": 76.8201881981322,
+        "latitude": 9.459154846001029
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81381219463563,
+          9.458735823662412
+        ]
+      },
+      "properties": {
+        "rh98": 21.719999,
+        "rh95": 20.780001,
+        "quality_flag": 1,
+        "sensitivity": 0.985372006893158,
+        "longitude": 76.81381219463563,
+        "latitude": 9.458735823662412
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82064107859766,
+          9.458700471712293
+        ]
+      },
+      "properties": {
+        "rh98": 28.309999,
+        "rh95": 26.739999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9854990243911743,
+        "longitude": 76.82064107859766,
+        "latitude": 9.458700471712293
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81472152882877,
+          9.458505110360035
+        ]
+      },
+      "properties": {
+        "rh98": 27.829999923706055,
+        "rh95": 26.629999,
+        "quality_flag": 1,
+        "sensitivity": 0.9872090220451355,
+        "longitude": 76.81472152882877,
+        "latitude": 9.458505110360035
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81403745503195,
+          9.458282632477673
+        ]
+      },
+      "properties": {
+        "rh98": 26.93000030517578,
+        "rh95": 25.200001,
+        "quality_flag": 1,
+        "sensitivity": 0.9882339835166931,
+        "longitude": 76.81403745503195,
+        "latitude": 9.458282632477673
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82086632919652,
+          9.458247277824611
+        ]
+      },
+      "properties": {
+        "rh98": 22.239999771118164,
+        "rh95": 21.049999,
+        "quality_flag": 1,
+        "sensitivity": 0.9858139753341675,
+        "longitude": 76.82086632919652,
+        "latitude": 9.458247277824611
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80834552521489,
+          9.458085985164637
+        ]
+      },
+      "properties": {
+        "rh98": 22.879999,
+        "rh95": 21.829999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9833390116691589,
+        "longitude": 76.80834552521489,
+        "latitude": 9.458085985164637
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8037917378502,
+          9.457883398201005
+        ]
+      },
+      "properties": {
+        "rh98": 19.920000076293945,
+        "rh95": 19.100000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.983489990234375,
+        "longitude": 76.8037917378502,
+        "latitude": 9.457883398201005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81449034416524,
+          9.457828264806533
+        ]
+      },
+      "properties": {
+        "rh98": 25.540001,
+        "rh95": 24.040001,
+        "quality_flag": 1,
+        "sensitivity": 0.9913480281829834,
+        "longitude": 76.81449034416524,
+        "latitude": 9.457828264806533
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80697620351071,
+          9.457414992819698
+        ]
+      },
+      "properties": {
+        "rh98": 23.139999,
+        "rh95": 21.979999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9822940230369568,
+        "longitude": 76.80697620351071,
+        "latitude": 9.457414992819698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81471560322497,
+          9.45737507344126
+        ]
+      },
+      "properties": {
+        "rh98": 23.850000381469727,
+        "rh95": 22.389999,
+        "quality_flag": 1,
+        "sensitivity": 0.9845979809761047,
+        "longitude": 76.81471560322497,
+        "latitude": 9.45737507344126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83178768724243,
+          9.457286413520515
+        ]
+      },
+      "properties": {
+        "rh98": 19.399999618530273,
+        "rh95": 18.309999,
+        "quality_flag": 1,
+        "sensitivity": 0.9806010127067566,
+        "longitude": 76.83178768724243,
+        "latitude": 9.457286413520515
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81516967563836,
+          9.457146712600636
+        ]
+      },
+      "properties": {
+        "rh98": 24.120001,
+        "rh95": 23.18000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9853990077972412,
+        "longitude": 76.81516967563836,
+        "latitude": 9.457146712600636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83201411758354,
+          9.457059220579627
+        ]
+      },
+      "properties": {
+        "rh98": 21.229999542236328,
+        "rh95": 19.549999,
+        "quality_flag": 1,
+        "sensitivity": 0.984607994556427,
+        "longitude": 76.83201411758354,
+        "latitude": 9.457059220579627
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80060020299202,
+          9.456995721337961
+        ]
+      },
+      "properties": {
+        "rh98": 22.620001,
+        "rh95": 21.790001,
+        "quality_flag": 1,
+        "sensitivity": 0.9938240051269531,
+        "longitude": 76.80060020299202,
+        "latitude": 9.456995721337961
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80446991609553,
+          9.45697585407513
+        ]
+      },
+      "properties": {
+        "rh98": 21.719999,
+        "rh95": 20.860001,
+        "quality_flag": 1,
+        "sensitivity": 0.9914159774780273,
+        "longitude": 76.80446991609553,
+        "latitude": 9.45697585407513
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81744358754982,
+          9.456682922410959
+        ]
+      },
+      "properties": {
+        "rh98": 29.649999618530273,
+        "rh95": 28.600000381469727,
+        "quality_flag": 1,
+        "sensitivity": 0.9814919829368591,
+        "longitude": 76.81744358754982,
+        "latitude": 9.456682922410959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80082548160355,
+          9.456542535575839
+        ]
+      },
+      "properties": {
+        "rh98": 24.670000076293945,
+        "rh95": 23.959999,
+        "quality_flag": 1,
+        "sensitivity": 0.9860159754753113,
+        "longitude": 76.80082548160355,
+        "latitude": 9.456542535575839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.79832037443235,
+          9.456329359706073
+        ]
+      },
+      "properties": {
+        "rh98": 15.09000015258789,
+        "rh95": 14.1899995803833,
+        "quality_flag": 1,
+        "sensitivity": 0.9915869832038879,
+        "longitude": 76.79832037443235,
+        "latitude": 9.456329359706073
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8078796398673,
+          9.456054255721822
+        ]
+      },
+      "properties": {
+        "rh98": 27.40999984741211,
+        "rh95": 26.700001,
+        "quality_flag": 1,
+        "sensitivity": 0.9835150241851807,
+        "longitude": 76.8078796398673,
+        "latitude": 9.456054255721822
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8053745414511,
+          9.455841130358115
+        ]
+      },
+      "properties": {
+        "rh98": 21.350000381469727,
+        "rh95": 20.450001,
+        "quality_flag": 1,
+        "sensitivity": 0.9816100001335144,
+        "longitude": 76.8053745414511,
+        "latitude": 9.455841130358115
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.83291744249381,
+          9.455698437671535
+        ]
+      },
+      "properties": {
+        "rh98": 23.479999542236328,
+        "rh95": 22.540001,
+        "quality_flag": 1,
+        "sensitivity": 0.9808380007743835,
+        "longitude": 76.83291744249381,
+        "latitude": 9.455698437671535
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81629833123178,
+          9.455332768752134
+        ]
+      },
+      "properties": {
+        "rh98": 18.200001,
+        "rh95": 16.209999,
+        "quality_flag": 1,
+        "sensitivity": 0.9888370037078857,
+        "longitude": 76.81629833123178,
+        "latitude": 9.455332768752134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81720765402665,
+          9.455102050951554
+        ]
+      },
+      "properties": {
+        "rh98": 20.780001,
+        "rh95": 19.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9824749827384949,
+        "longitude": 76.81720765402665,
+        "latitude": 9.455102050951554
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81652358669858,
+          9.454879576913694
+        ]
+      },
+      "properties": {
+        "rh98": 18.870001,
+        "rh95": 17.34000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9918599724769592,
+        "longitude": 76.81652358669858,
+        "latitude": 9.454879576913694
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82335238427603,
+          9.454844186530183
+        ]
+      },
+      "properties": {
+        "rh98": 23.110001,
+        "rh95": 21.90999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9810180068016052,
+        "longitude": 76.82335238427603,
+        "latitude": 9.454844186530183
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81060409184997,
+          9.454684133364887
+        ]
+      },
+      "properties": {
+        "rh98": 17.899999618530273,
+        "rh95": 17.110001,
+        "quality_flag": 1,
+        "sensitivity": 0.9927880167961121,
+        "longitude": 76.81060409184997,
+        "latitude": 9.454684133364887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8169776545111,
+          9.454651214540556
+        ]
+      },
+      "properties": {
+        "rh98": 20.629999,
+        "rh95": 19.360001,
+        "quality_flag": 1,
+        "sensitivity": 0.9877550005912781,
+        "longitude": 76.8169776545111,
+        "latitude": 9.454651214540556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82357881990744,
+          9.454616998259025
+        ]
+      },
+      "properties": {
+        "rh98": 24.379999,
+        "rh95": 23.260000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9833800196647644,
+        "longitude": 76.82357881990744,
+        "latitude": 9.454616998259025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80627798194904,
+          9.454480396859877
+        ]
+      },
+      "properties": {
+        "rh98": 19.700001,
+        "rh95": 18.760000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.98232102394104,
+        "longitude": 76.80627798194904,
+        "latitude": 9.454480396859877
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81765934824189,
+          9.454421673614643
+        ]
+      },
+      "properties": {
+        "rh98": 24.75,
+        "rh95": 23.59000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9805790185928345,
+        "longitude": 76.81765934824189,
+        "latitude": 9.454421673614643
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8172029087312,
+          9.454198022499586
+        ]
+      },
+      "properties": {
+        "rh98": 23.93000030517578,
+        "rh95": 20.860001,
+        "quality_flag": 1,
+        "sensitivity": 0.9886559844017029,
+        "longitude": 76.8172029087312,
+        "latitude": 9.454198022499586
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8238040646592,
+          9.454163803609887
+        ]
+      },
+      "properties": {
+        "rh98": 24.420000076293945,
+        "rh95": 22.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9825469851493835,
+        "longitude": 76.8238040646592,
+        "latitude": 9.454163803609887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80263357561836,
+          9.45404709260641
+        ]
+      },
+      "properties": {
+        "rh98": 19.770000457763672,
+        "rh95": 19.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.9826340079307556,
+        "longitude": 76.80263357561836,
+        "latitude": 9.45404709260641
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80946240951941,
+          9.45401197530064
+        ]
+      },
+      "properties": {
+        "rh98": 22.649999618530273,
+        "rh95": 21.829999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9834039807319641,
+        "longitude": 76.80946240951941,
+        "latitude": 9.45401197530064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81742816244667,
+          9.453744830413694
+        ]
+      },
+      "properties": {
+        "rh98": 24.979999542236328,
+        "rh95": 23.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9919540286064148,
+        "longitude": 76.81742816244667,
+        "latitude": 9.453744830413694
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82425693420078,
+          9.453709426654598
+        ]
+      },
+      "properties": {
+        "rh98": 21.90999984741211,
+        "rh95": 20.670000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9879649877548218,
+        "longitude": 76.82425693420078,
+        "latitude": 9.453709426654598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81788104148677,
+          9.453290460203938
+        ]
+      },
+      "properties": {
+        "rh98": 26.620001,
+        "rh95": 22.920000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9931049942970276,
+        "longitude": 76.81788104148677,
+        "latitude": 9.453290460203938
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82448217761745,
+          9.45325623182666
+        ]
+      },
+      "properties": {
+        "rh98": 24.459999,
+        "rh95": 22.43000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9815279841423035,
+        "longitude": 76.82448217761745,
+        "latitude": 9.45325623182666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80991293846,
+          9.453105597258638
+        ]
+      },
+      "properties": {
+        "rh98": 21.379999,
+        "rh95": 20.290001,
+        "quality_flag": 1,
+        "sensitivity": 0.985010027885437,
+        "longitude": 76.80991293846,
+        "latitude": 9.453105597258638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81196157758002,
+          9.453095034584026
+        ]
+      },
+      "properties": {
+        "rh98": 26.219999,
+        "rh95": 24.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9806380271911621,
+        "longitude": 76.81196157758002,
+        "latitude": 9.453095034584026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8008066713847,
+          9.45292638890718
+        ]
+      },
+      "properties": {
+        "rh98": 25.31999969482422,
+        "rh95": 24.420000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9806510210037231,
+        "longitude": 76.8008066713847,
+        "latitude": 9.45292638890718
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81810629386669,
+          9.452837267938271
+        ]
+      },
+      "properties": {
+        "rh98": 23.399999618530273,
+        "rh95": 19.770000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9845309853553772,
+        "longitude": 76.81810629386669,
+        "latitude": 9.452837267938271
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80103194805645,
+          9.452473203455943
+        ]
+      },
+      "properties": {
+        "rh98": 22.65999984741211,
+        "rh95": 20.520000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9931809902191162,
+        "longitude": 76.80103194805645,
+        "latitude": 9.452473203455943
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80786075698235,
+          9.452438123067592
+        ]
+      },
+      "properties": {
+        "rh98": 29.440001,
+        "rh95": 28.459999,
+        "quality_flag": 1,
+        "sensitivity": 0.9821339845657349,
+        "longitude": 76.80786075698235,
+        "latitude": 9.452438123067592
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81833154574211,
+          9.45238407562776
+        ]
+      },
+      "properties": {
+        "rh98": 27.670000076293945,
+        "rh95": 26.139999,
+        "quality_flag": 1,
+        "sensitivity": 0.993270993232727,
+        "longitude": 76.81833154574211,
+        "latitude": 9.45238407562776
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82516028722304,
+          9.452348659359155
+        ]
+      },
+      "properties": {
+        "rh98": 26.850000381469727,
+        "rh95": 25.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9855679869651794,
+        "longitude": 76.82516028722304,
+        "latitude": 9.452348659359155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80398992443654,
+          9.452232009432235
+        ]
+      },
+      "properties": {
+        "rh98": 26.020000457763672,
+        "rh95": 24.709999,
+        "quality_flag": 1,
+        "sensitivity": 0.9919379949569702,
+        "longitude": 76.80398992443654,
+        "latitude": 9.452232009432235
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81878560895485,
+          9.452155711723604
+        ]
+      },
+      "properties": {
+        "rh98": 21.15999984741211,
+        "rh95": 19.65999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9909980297088623,
+        "longitude": 76.81878560895485,
+        "latitude": 9.452155711723604
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82538672012451,
+          9.452121470422384
+        ]
+      },
+      "properties": {
+        "rh98": 28.010000228881836,
+        "rh95": 26.81999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9869760274887085,
+        "longitude": 76.82538672012451,
+        "latitude": 9.452121470422384
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82766295955267,
+          9.45210963435209
+        ]
+      },
+      "properties": {
+        "rh98": 17.06999969482422,
+        "rh95": 15.90999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9882050156593323,
+        "longitude": 76.82766295955267,
+        "latitude": 9.45210963435209
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80148485128754,
+          9.452018850658147
+        ]
+      },
+      "properties": {
+        "rh98": 22.770000457763672,
+        "rh95": 21.829999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.987621009349823,
+        "longitude": 76.80148485128754,
+        "latitude": 9.452018850658147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80421637377037,
+          9.452004831559895
+        ]
+      },
+      "properties": {
+        "rh98": 25.84000015258789,
+        "rh95": 24.940001,
+        "quality_flag": 1,
+        "sensitivity": 0.983555018901825,
+        "longitude": 76.80421637377037,
+        "latitude": 9.452004831559895
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80854009538099,
+          9.451756583033568
+        ]
+      },
+      "properties": {
+        "rh98": 22.84000015258789,
+        "rh95": 21.5,
+        "quality_flag": 1,
+        "sensitivity": 0.9922069907188416,
+        "longitude": 76.80854009538099,
+        "latitude": 9.451756583033568
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82583958503733,
+          9.45166709227048
+        ]
+      },
+      "properties": {
+        "rh98": 25.43000030517578,
+        "rh95": 23.709999,
+        "quality_flag": 1,
+        "sensitivity": 0.9855819940567017,
+        "longitude": 76.82583958503733,
+        "latitude": 9.45166709227048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82811582090234,
+          9.451655253830202
+        ]
+      },
+      "properties": {
+        "rh98": 19.31999969482422,
+        "rh95": 18.379999,
+        "quality_flag": 1,
+        "sensitivity": 0.9800729751586914,
+        "longitude": 76.82811582090234,
+        "latitude": 9.451655253830202
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82014541888299,
+          9.451018603574022
+        ]
+      },
+      "properties": {
+        "rh98": 20.860001,
+        "rh95": 19.700001,
+        "quality_flag": 1,
+        "sensitivity": 0.984732985496521,
+        "longitude": 76.82014541888299,
+        "latitude": 9.451018603574022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80238947799674,
+          9.450884134921882
+        ]
+      },
+      "properties": {
+        "rh98": 16.65999984741211,
+        "rh95": 15.800000190734863,
+        "quality_flag": 1,
+        "sensitivity": 0.9931240081787109,
+        "longitude": 76.80238947799674,
+        "latitude": 9.450884134921882
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81968898328914,
+          9.45079495510935
+        ]
+      },
+      "properties": {
+        "rh98": 25.879999,
+        "rh95": 24.639999,
+        "quality_flag": 1,
+        "sensitivity": 0.9926990270614624,
+        "longitude": 76.81968898328914,
+        "latitude": 9.45079495510935
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82629006519709,
+          9.450760701721963
+        ]
+      },
+      "properties": {
+        "rh98": 28.350000381469727,
+        "rh95": 27.270000457763672,
+        "quality_flag": 1,
+        "sensitivity": 0.9912509918212891,
+        "longitude": 76.82629006519709,
+        "latitude": 9.450760701721963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8051198122231,
+          9.450644101779208
+        ]
+      },
+      "properties": {
+        "rh98": 17.40999984741211,
+        "rh95": 16.65999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9841489791870117,
+        "longitude": 76.8051198122231,
+        "latitude": 9.450644101779208
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8119485696284,
+          9.450608948682993
+        ]
+      },
+      "properties": {
+        "rh98": 19.280001,
+        "rh95": 17.030001,
+        "quality_flag": 1,
+        "sensitivity": 0.9841960072517395,
+        "longitude": 76.8119485696284,
+        "latitude": 9.450608948682993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8205982908018,
+          9.450564231132415
+        ]
+      },
+      "properties": {
+        "rh98": 16.059999,
+        "rh95": 15.09000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9804329872131348,
+        "longitude": 76.8205982908018,
+        "latitude": 9.450564231132415
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82196403233468,
+          9.45055715102489
+        ]
+      },
+      "properties": {
+        "rh98": 18.979999542236328,
+        "rh95": 17.670000076293945,
+        "quality_flag": 1,
+        "sensitivity": 0.9814950227737427,
+        "longitude": 76.82196403233468,
+        "latitude": 9.45055715102489
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81991423207894,
+          9.450341762372553
+        ]
+      },
+      "properties": {
+        "rh98": 21.979999542236328,
+        "rh95": 20.559999,
+        "quality_flag": 1,
+        "sensitivity": 0.9888259768486023,
+        "longitude": 76.81991423207894,
+        "latitude": 9.450341762372553
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8267429272622,
+          9.450306322930988
+        ]
+      },
+      "properties": {
+        "rh98": 29.59000015258789,
+        "rh95": 28.129999,
+        "quality_flag": 1,
+        "sensitivity": 0.9894189834594727,
+        "longitude": 76.8267429272622,
+        "latitude": 9.450306322930988
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80534508180317,
+          9.450190914832948
+        ]
+      },
+      "properties": {
+        "rh98": 27,
+        "rh95": 25.56999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9800990223884583,
+        "longitude": 76.80534508180317,
+        "latitude": 9.450190914832948
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81217382942313,
+          9.450155759029307
+        ]
+      },
+      "properties": {
+        "rh98": 17.219999,
+        "rh95": 16.469999,
+        "quality_flag": 1,
+        "sensitivity": 0.9904599785804749,
+        "longitude": 76.81217382942313,
+        "latitude": 9.450155759029307
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.820367103642,
+          9.449887390322024
+        ]
+      },
+      "properties": {
+        "rh98": 21.829999923706055,
+        "rh95": 20.559999,
+        "quality_flag": 1,
+        "sensitivity": 0.9907600283622742,
+        "longitude": 76.820367103642,
+        "latitude": 9.449887390322024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82059353897854,
+          9.449660204157384
+        ]
+      },
+      "properties": {
+        "rh98": 17.81999969482422,
+        "rh95": 16.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9836249947547913,
+        "longitude": 76.82059353897854,
+        "latitude": 9.449660204157384
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81467414472411,
+          9.449464812875602
+        ]
+      },
+      "properties": {
+        "rh98": 16.25,
+        "rh95": 15.609999656677246,
+        "quality_flag": 1,
+        "sensitivity": 0.990218997001648,
+        "longitude": 76.81467414472411,
+        "latitude": 9.449464812875602
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8103481077676,
+          9.449261114718896
+        ]
+      },
+      "properties": {
+        "rh98": 21.379999,
+        "rh95": 20.450001,
+        "quality_flag": 1,
+        "sensitivity": 0.9853619933128357,
+        "longitude": 76.8103481077676,
+        "latitude": 9.449261114718896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8208187860183,
+          9.44920701117412
+        ]
+      },
+      "properties": {
+        "rh98": 24.68000030517578,
+        "rh95": 23.290001,
+        "quality_flag": 1,
+        "sensitivity": 0.9907649755477905,
+        "longitude": 76.8208187860183,
+        "latitude": 9.44920701117412
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82764745538312,
+          9.449171558373697
+        ]
+      },
+      "properties": {
+        "rh98": 15.470000267028809,
+        "rh95": 14.489999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9884160161018372,
+        "longitude": 76.82764745538312,
+        "latitude": 9.449171558373697
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82127165497104,
+          9.448752638431698
+        ]
+      },
+      "properties": {
+        "rh98": 31.489999771118164,
+        "rh95": 29.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9901710152626038,
+        "longitude": 76.82127165497104,
+        "latitude": 9.448752638431698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82787269212746,
+          9.44871836265406
+        ]
+      },
+      "properties": {
+        "rh98": 11.680000305175781,
+        "rh95": 10.479999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9901919960975647,
+        "longitude": 76.82787269212746,
+        "latitude": 9.44871836265406
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81535227812807,
+          9.44855725572892
+        ]
+      },
+      "properties": {
+        "rh98": 15.6899995803833,
+        "rh95": 14.899999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9807469844818115,
+        "longitude": 76.81535227812807,
+        "latitude": 9.44855725572892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82149690067628,
+          9.448299445269413
+        ]
+      },
+      "properties": {
+        "rh98": 28.760000228881836,
+        "rh95": 27.260000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9867749810218811,
+        "longitude": 76.82149690067628,
+        "latitude": 9.448299445269413
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82240619985262,
+          9.448068718039568
+        ]
+      },
+      "properties": {
+        "rh98": 23.329999923706055,
+        "rh95": 21.799999,
+        "quality_flag": 1,
+        "sensitivity": 0.991989016532898,
+        "longitude": 76.82240619985262,
+        "latitude": 9.448068718039568
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81398180589177,
+          9.447660278254956
+        ]
+      },
+      "properties": {
+        "rh98": 21.149999618530273,
+        "rh95": 19.989999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9803310036659241,
+        "longitude": 76.81398180589177,
+        "latitude": 9.447660278254956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82217501198315,
+          9.447391878680017
+        ]
+      },
+      "properties": {
+        "rh98": 28.649999618530273,
+        "rh95": 26.059999,
+        "quality_flag": 1,
+        "sensitivity": 0.9926390051841736,
+        "longitude": 76.82217501198315,
+        "latitude": 9.447391878680017
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81420706159176,
+          9.447207088082957
+        ]
+      },
+      "properties": {
+        "rh98": 24.969999,
+        "rh95": 23.329999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9828410148620605,
+        "longitude": 76.81420706159176,
+        "latitude": 9.447207088082957
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82240144459115,
+          9.447164691849505
+        ]
+      },
+      "properties": {
+        "rh98": 12.920000076293945,
+        "rh95": 11.489999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9846019744873047,
+        "longitude": 76.82240144459115,
+        "latitude": 9.447164691849505
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.822626688043,
+          9.446711498396741
+        ]
+      },
+      "properties": {
+        "rh98": 20.110001,
+        "rh95": 19.209999,
+        "quality_flag": 1,
+        "sensitivity": 0.9851340055465698,
+        "longitude": 76.822626688043,
+        "latitude": 9.446711498396741
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80805771105008,
+          9.446560734952442
+        ]
+      },
+      "properties": {
+        "rh98": 16.139999,
+        "rh95": 14.789999961853027,
+        "quality_flag": 1,
+        "sensitivity": 0.9836379885673523,
+        "longitude": 76.80805771105008,
+        "latitude": 9.446560734952442
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80851059707848,
+          9.446106376109789
+        ]
+      },
+      "properties": {
+        "rh98": 17.75,
+        "rh95": 15.989999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9850890040397644,
+        "longitude": 76.80851059707848,
+        "latitude": 9.446106376109789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81283423272122,
+          9.445858088971802
+        ]
+      },
+      "properties": {
+        "rh98": 23.520000457763672,
+        "rh95": 22.31999969482422,
+        "quality_flag": 1,
+        "sensitivity": 0.9921500086784363,
+        "longitude": 76.81283423272122,
+        "latitude": 9.445858088971802
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82330479365709,
+          9.445803930691737
+        ]
+      },
+      "properties": {
+        "rh98": 19.469999,
+        "rh95": 18.229999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9821850061416626,
+        "longitude": 76.82330479365709,
+        "latitude": 9.445803930691737
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80873585998059,
+          9.445653188257541
+        ]
+      },
+      "properties": {
+        "rh98": 14.9399995803833,
+        "rh95": 14.079999923706055,
+        "quality_flag": 1,
+        "sensitivity": 0.9838629961013794,
+        "longitude": 76.80873585998059,
+        "latitude": 9.445653188257541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.82353003527119,
+          9.445350737015959
+        ]
+      },
+      "properties": {
+        "rh98": 30.370001,
+        "rh95": 28.15999984741211,
+        "quality_flag": 1,
+        "sensitivity": 0.9904990196228027,
+        "longitude": 76.82353003527119,
+        "latitude": 9.445350737015959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.80668372636967,
+          9.444985698241895
+        ]
+      },
+      "properties": {
+        "rh98": 19.100000381469727,
+        "rh95": 18.120001,
+        "quality_flag": 1,
+        "sensitivity": 0.9845070242881775,
+        "longitude": 76.80668372636967,
+        "latitude": 9.444985698241895
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81601501005993,
+          9.444711602078648
+        ]
+      },
+      "properties": {
+        "rh98": 23.290001,
+        "rh95": 22.239999771118164,
+        "quality_flag": 1,
+        "sensitivity": 0.9816370010375977,
+        "longitude": 76.81601501005993,
+        "latitude": 9.444711602078648
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81373762164039,
+          9.444497345899558
+        ]
+      },
+      "properties": {
+        "rh98": 21.90999984741211,
+        "rh95": 20.899999618530273,
+        "quality_flag": 1,
+        "sensitivity": 0.9839239716529846,
+        "longitude": 76.81373762164039,
+        "latitude": 9.444497345899558
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81691956750069,
+          9.443576860940924
+        ]
+      },
+      "properties": {
+        "rh98": 19.020000457763672,
+        "rh95": 18.190001,
+        "quality_flag": 1,
+        "sensitivity": 0.9867389798164368,
+        "longitude": 76.81691956750069,
+        "latitude": 9.443576860940924
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81464218723232,
+          9.443362609317214
+        ]
+      },
+      "properties": {
+        "rh98": 26.370001,
+        "rh95": 24.979999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9853760004043579,
+        "longitude": 76.81464218723232,
+        "latitude": 9.443362609317214
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.8173724365741,
+          9.443122493510396
+        ]
+      },
+      "properties": {
+        "rh98": 22.690001,
+        "rh95": 21.68000030517578,
+        "quality_flag": 1,
+        "sensitivity": 0.9803720116615295,
+        "longitude": 76.8173724365741,
+        "latitude": 9.443122493510396
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81496931357142,
+          9.462346058005124
+        ]
+      },
+      "properties": {
+        "rh98": 19.290001,
+        "rh95": 18.729999542236328,
+        "quality_flag": 1,
+        "sensitivity": 0.9881809949874878,
+        "longitude": 76.81496931357142,
+        "latitude": 9.462346058005124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81243576218424,
+          9.456708809076598
+        ]
+      },
+      "properties": {
+        "rh98": 23.479999542236328,
+        "rh95": 22.25,
+        "quality_flag": 1,
+        "sensitivity": 0.9807180166244507,
+        "longitude": 76.81243576218424,
+        "latitude": 9.456708809076598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81288628478265,
+          9.455802428149306
+        ]
+      },
+      "properties": {
+        "rh98": 17.34000015258789,
+        "rh95": 16.59000015258789,
+        "quality_flag": 1,
+        "sensitivity": 0.9886599779129028,
+        "longitude": 76.81288628478265,
+        "latitude": 9.455802428149306
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": false,
+        "type": "Point",
+        "coordinates": [
+          76.81378969199764,
+          9.454441680849243
+        ]
+      },
+      "properties": {
+        "rh98": 18.799999,
+        "rh95": 18.010000228881836,
+        "quality_flag": 1,
+        "sensitivity": 0.9870830178260803,
+        "longitude": 76.81378969199764,
+        "latitude": 9.454441680849243
+      }
+    }
+  ],
+  "metadata": {
+    "count": 348,
+    "date_range": [
+      "2019-04-01",
+      "2025-01-31"
+    ],
+    "quality_flag": 1,
+    "sensitivity_threshold": 0.98,
+    "aoi_original_area_km2": 0.03543045646864085,
+    "aoi_expanded": true,
+    "aoi_expanded_area_km2": 21.38009998344206,
+    "buffer_km": 2.5,
+    "fetched_at": "2026-01-31T05:33:46.931505",
+    "note": "GEDI points from expanded region used for calibration training"
+  }
+}

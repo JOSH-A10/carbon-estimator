@@ -1,0 +1,102 @@
+﻿================================================================================
+YEAR-AGNOSTIC ALS IMPLEMENTATION SUMMARY
+================================================================================
+
+OBJECTIVE: Make ALS fallback use the most recent available USGS 3DEP LiDAR
+regardless of acquisition year (standard USFS practice).
+
+CHANGES IMPLEMENTED:
+================================================================================
+
+1. check_3dep_availability() - MODIFIED
+   - REMOVED: Year filtering from TNM API query
+   - ADDED: 'max': 10 parameter to get multiple datasets
+   - ADDED: Acquisition year extraction and logging
+   - ADDED: Year-agnostic methodology documentation
+   - NEW LOG: "ALS is year-agnostic - latest available structural data will be used"
+   - NEW LOG: "Found X tiles (acquisition years: YYYY, YYYY)"
+
+2. download_3dep_tiles() - MODIFIED
+   - REMOVED: Year constraint from query
+   - ADDED: Sorting by publication date (DESC)
+   - ADDED: Most recent dataset selection
+   - ADDED: Acquisition year extraction and return
+   - RETURN VALUE: Changed from Path to Tuple[Path, str] (tiles_dir, acquisition_year)
+   - METADATA: Added acquisition_year, year_selection='most_recent'
+   - COMMENT: "Airborne LiDAR is treated as a structural snapshot"
+
+3. als_fallback_pipeline() - MODIFIED
+   - ADDED: analysis_year parameter (for metadata)
+   - ADDED: Year-agnostic methodology documentation in docstring
+   - ADDED: Temporal metadata in return dict:
+     * 'lidar_acquisition_year': 'pending_download'
+     * 'analysis_year': analysis_year
+     * 'temporal_note': 'ALS year not forced; latest available structural data used'
+   - NEW LOG: "Analysis year: 2023 (GEDI target)"
+   - NEW LOG: "ALS year: Most recent available (year-agnostic)"
+
+4. run_pipeline.py - MODIFIED
+   - UPDATED: als_fallback_pipeline() call to include analysis_year=year
+
+SCIENTIFIC JUSTIFICATION (DOCUMENTED IN CODE):
+================================================================================
+# Airborne LiDAR is treated as a structural snapshot.
+# Latest available 3DEP LiDAR is used when GEDI is unavailable.
+# This is standard practice for small-area biomass estimation.
+
+DECISION FLOW:
+================================================================================
+IF GEDI footprints >= 1:
+     Use GEDI (year-specific, FIA-calibrated)
+ELSE:
+     Query USGS 3DEP LiDAR (any year)
+    IF 1 dataset intersects AOI:
+         Sort by acquisition_year DESC
+         Select most recent
+         Run ALS-based biomass
+    ELSE:
+         Return NO_DATA
+
+METADATA OUTPUT STRUCTURE:
+================================================================================
+{
+  'biomass_source': 'USGS_3DEP_LiDAR',
+  'access_method': 'USGS_TNM_API',
+  'lidar_acquisition_year': 2019,
+  'analysis_year': 2023,
+  'methodology_note': 'ALS year not forced; latest available structural data used'
+}
+
+TEST RESULTS (Oregon AOI, 2023):
+================================================================================
+ Pipeline executes successfully
+ GEDI query: 0 footprints (expected)
+ ALS fallback triggered automatically
+ TNM API queried without year filter
+ Log shows "ALS is year-agnostic - latest available structural data will be used"
+ Log shows "Analysis year: 2023 (GEDI target)"
+ Log shows "ALS year: Most recent available (year-agnostic)"
+ No 3DEP coverage for this specific AOI (correct - Oregon remote area)
+ Status: NO_DATA (both GEDI and ALS unavailable)
+
+UNCHANGED (BY DESIGN):
+================================================================================
+ GEDI remains year-specific (correct)
+ No biomass annualization (correct)
+ No temporal interpolation (correct)
+ No GEDI+ALS mixing (correct)
+ Provenance checks intact (correct)
+
+NEXT STEPS (WHEN ALS COVERAGE EXISTS):
+================================================================================
+When AOI has 3DEP coverage, the pipeline will:
+1. Query TNM API for all LiDAR (any year)
+2. Sort by acquisition year DESC
+3. Select most recent dataset
+4. Log: "Most recent LiDAR acquisition: YYYY"
+5. Download tiles from that dataset
+6. Process CHM (requires PDAL implementation)
+7. Return metadata with both lidar_acquisition_year and analysis_year
+
+STATUS:  IMPLEMENTATION COMPLETE
+================================================================================

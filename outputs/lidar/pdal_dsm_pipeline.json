@@ -1,0 +1,39 @@
+{
+  "pipeline": [
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\0-0-0-0.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\1-0-0-0.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\1-0-1-0.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\1-1-0-0.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\1-1-0-1.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\1-1-1-0.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\10-10-1000-505.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\10-10-1001-505.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\10-10-1007-505.laz",
+    "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\tiles\\cache\\75813\\10-10-1008-505.laz",
+    {
+      "type": "filters.merge"
+    },
+    {
+      "type": "filters.crop",
+      "bounds": "([-10391680.0, -10374970.000000002], [3648340.27051393, 3665266.0568784317])"
+    },
+    {
+      "type": "filters.reprojection",
+      "out_srs": "EPSG:32615"
+    },
+    {
+      "type": "filters.range",
+      "limits": "Classification![7:7],Classification![18:18]"
+    },
+    {
+      "type": "writers.gdal",
+      "filename": "D:\\Project-final\\carbon-estimator\\outputs\\lidar\\dsm_1m.tif",
+      "resolution": 1.0,
+      "output_type": "max",
+      "gdalopts": "TILED=YES,COMPRESS=LZW,BIGTIFF=IF_SAFER",
+      "bounds": "([466623.9474538861, 480962.368755616], [3442915.720574986, 3457367.457463749])",
+      "override_srs": "EPSG:32615",
+      "nodata": "-9999"
+    }
+  ]
+}

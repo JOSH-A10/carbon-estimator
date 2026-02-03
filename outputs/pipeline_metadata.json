@@ -1,0 +1,101 @@
+{
+  "status": "success",
+  "start_time": "2026-02-02T17:52:30.333058",
+  "aoi_path": "data\\raw\\FUSED_AOI_2023_2024.tif",
+  "year": 2023,
+  "output_directory": "outputs",
+  "aoi_metadata": {
+    "bounds": {
+      "west": -93.35004971679149,
+      "south": 31.119977061638934,
+      "east": -93.19994123281512,
+      "north": 31.25005311477944
+    },
+    "area_ha": 24057.392130608467,
+    "area_km2": 240.57392130608466,
+    "geometry_count": 1,
+    "crs": "EPSG:4326",
+    "source_file": "data\\raw\\FUSED_AOI_2023_2024.tif"
+  },
+  "sentinel2_metadata": {
+    "status": "success",
+    "usage_scope": "QA_VISUALIZATION_ONLY",
+    "warning": "NOT for biomass estimation - use GEDI L4A",
+    "outputs": {
+      "ndvi": "outputs\\sentinel2\\ndvi.tif",
+      "evi": "outputs\\sentinel2\\evi.tif",
+      "ndmi": "outputs\\sentinel2\\ndmi.tif"
+    },
+    "year": 2023,
+    "image_count": 21
+  },
+  "sentinel1_metadata": {
+    "status": "success",
+    "usage_scope": "DISTURBANCE_DETECTION_ONLY",
+    "warning": "NOT for biomass/height - use GEDI L4A",
+    "outputs": {
+      "vv": "outputs\\sentinel1\\vv.tif",
+      "vh": "outputs\\sentinel1\\vh.tif"
+    },
+    "year": 2023,
+    "image_count": 52
+  },
+  "forest_mask_path": "outputs\\masks\\forest_mask.tif",
+  "forest_area_ha": 9915.643411764708,
+  "gedi_result": {
+    "status": "no_data",
+    "footprint_count": 0,
+    "mean_agb_Mg_ha": 0.0,
+    "std_agb_Mg_ha": 0.0,
+    "reason": "No GEDI L4A footprints intersect AOI for selected year",
+    "suggestion": "Increase AOI size or select a different year (GEDI operational: 2019-04 to present)",
+    "gedi_available": false
+  },
+  "biomass_source": "USGS_3DEP_LiDAR",
+  "als_result": {
+    "status": "success",
+    "footprint_count": -1,
+    "mean_agb_Mg_ha": 5187.016754270697,
+    "std_agb_Mg_ha": 2843.1291377740517,
+    "biomass_source": "USGS_3DEP_LiDAR",
+    "method": "PDAL_point_cloud_processing",
+    "allometry": "FIA height-based: AGB = 0.168 * H^2.47",
+    "chm_resolution_m": 1,
+    "aggregation_scale_m": 30,
+    "processing_engine": "PDAL",
+    "lidar_project": "LA_Sabine_River_Lidar_2018_D18",
+    "lidar_projects_used": 1,
+    "lidar_acquisition_year": "2018",
+    "analysis_year": 2023,
+    "temporal_note": "ALS year not forced; latest available structural data used",
+    "tiles_processed": 10,
+    "access_method": "USGS_3DEP_ArcGIS_API",
+    "als_available": true
+  },
+  "carbon_result": {
+    "aoi_area_ha": 9915.643411764708,
+    "forest_area_ha": 9915.643411764708,
+    "mean_agb_Mg_ha": 5187.016754270697,
+    "total_agb_Mg": 51432608.50619739,
+    "total_carbon_Mg": 24173325.997912772,
+    "total_co2e_Mg": 88716106.41233987,
+    "carbon_Mg_ha": 2437.8978745072272,
+    "co2e_Mg_ha": 8947.085199441524,
+    "uncertainty_percent": 55.474325713907064,
+    "methodology": "GEDI L4A area-based biomass estimation",
+    "data_source": "GEDI L4A",
+    "ipcc_carbon_fraction": 0.47,
+    "co2e_conversion_factor": 3.67,
+    "notes": [
+      "Carbon stock represents landscape-scale total for research purposes",
+      "Results are area-weighted from GEDI L4A FIA-calibrated biomass",
+      "No tree-level or species-based estimation performed"
+    ],
+    "biomass_source": "USGS_3DEP_LiDAR",
+    "method": "height-based FIA allometry",
+    "reason": "GEDI L4A footprints = 0"
+  },
+  "end_time": "2026-02-02T17:53:55.248618",
+  "duration_seconds": 84.91556,
+  "final_result": "outputs\\results\\carbon_stock_summary.json"
+}
